@@ -1,3 +1,6 @@
+# 最新：12/01 06:40 早巡檢 完成｜Gate 5/5
+runId 2d33c194-8aff-491d-b6d2-06c96036aa2d｜completedAt 2026-11-30T22:40:22.663Z｜查詢 17 次｜relayImport ok（market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 板塊分批 0｜讀回等待 0｜Gate 重試 0｜網站批次輪詢 17
+異常：無｜主結論變化：無
 # 最新：11/30 22:36 晚巡檢 完成｜Gate 5/5
 runId 62a6984f-6962-4af5-8d4f-657e0c27f120｜completedAt 2026-11-30T14:36:37.932Z｜查詢 15 次｜relayImport ok（market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 板塊分批 0｜讀回等待 0｜Gate 重試 0｜網站批次輪詢 15
 異常：fullMarketScanner:source_error｜主結論變化：8299 群聯 避開→觀望、2404 漢唐 避開→觀望、2330 台積電 避開→觀望
