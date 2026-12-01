@@ -1,4 +1,6 @@
-授權與範圍：擁有者明確授權 v264 單次部署，2026-12-02 部署成功；v263 source 7969bbe24f5a14b7f1149ea2b5658bfcb4e99c46（儲存版本256）保留回滾；新版交接新增的 v265、v266 與 relay-taiex-14m 尚待本對話授權。
-部署 source a8f045a55ce8d36b110b5d0f64afb90246dd62a2；HTML SHA-256 7ec8b5cbd666fc06df517c659c104604c515438dae5ad3ef3c8072a0146aff25；匿名化後台 SHA-256 eeaa5bbaed61bc0c0ef99003268df7c6ecfadbe3ba7d3f5cc36786112ec618a3，均符合 v264 原交接。
-patch SHA-256 9cd82df164b9392f70670bf8b0ee741c2c408e77d38cb351654791be755cdf5a 與 v263 基線匿名化後台 f7deebdd… 均相符；git apply --index、node build.mjs 成功；TZ=UTC npm test 完整僅跑一次，exit 0，最後一組133/133、fail 0；測試後兩個 SHA 再核對相符。
-部署後僅 GET /api/master-model?id=8299 一次：HTTP 200；report.advisoryPanels.mainConclusion.chart.dates 筆數=120，chart.open 非 null 筆數=0（舊快照重抓前可為0，依交接保留灰色收盤短線）；讀回 2026-12-01T18:22:35.565Z。
+授權：擁有者明確授權 v264＋v265＋v266 及中繼修改；沿用已部署且驗證過的 v264（a8f045a），依序套 v265、v266；2026-12-02 本輪單次部署成功，v263 source 7969bbe24f5a14b7f1149ea2b5658bfcb4e99c46（儲存版本256）保留回滾。
+部署 source a112c5c4e8318dca62c5da2b41b090e9044cf02e；HTML SHA-256 1d951624bb3cb4cbe88064eb21f779fb8591ed541d998fe00a79697d5e4466d5；匿名化後台 SHA-256 d7e24f28dcdcb1853ae2964b871e1fc4743913fb84f5f3f34cf2009525782585，均與交接相符，測試後再核對相符。
+patch SHA-256：v264 9cd82df164b9392f70670bf8b0ee741c2c408e77d38cb351654791be755cdf5a；v265 1f5d7e938a32db1fc6b6fac2962dafd46b235b506da1d71b9c5610d5cf947f9f；v266 02e636b1d2c606e37c9fbd2e2f2db69e1e01d9306f25163adb772808009d7e89；中繼 8645c286290cf9be650020e9af3b0099d8c2ef15ac4c866fdf015d1e92ad73ee；node build.mjs 成功，TZ=UTC npm test 完整一次 exit 0，最後一組142/142、fail 0。
+中繼 main 提交 50b025f2cdc1f9ee1a74fc27ec14e8f26f2f7238（GitHub連接器，兩檔已讀回與測試版本逐字相符；blob f77de17f27d2ba432f14d6e4749cdd2d047cbfb7／0d0c1e6afaa542aa04d4503893ea8c345252ad80）；python3 -m unittest discover -s tests -p test_cross_market.py：7/7、exit 0。
+部署後首次 GET /api/market-overview 回應無法解析JSON（該次HTTP碼未保存，數字未驗證）；GET /api/main-conclusions HTTP 200，symbols=5。跨市場工作 46715697497 已 success；中繼快照 generated_at=2026-12-01T18:31:20.322285+00:00、status=ok，台股歷史=262，達241筆以上。
+中繼工作完成後再 GET /api/market-overview：HTTP 200、taiex.observations=41、ma[20]非null／ma[60]與ma[240]為null、indicators=5（2026-12-01T18:33:21.514Z）；網站跨市場既有快取TTL一小時，目前41筆尚未對齊中繼262筆，缺項保留，不補值。
