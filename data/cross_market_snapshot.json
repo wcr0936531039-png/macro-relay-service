@@ -1,10 +1,1557 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T11:11:18.734374+00:00",
+  "generated_at": "2026-12-01T18:31:20.322285+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
       "history": [
+        {
+          "date": "2025-11-03",
+          "value": 28334.59,
+          "totalValueTwd": 581496914983.0,
+          "available_at": "2025-11-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-04",
+          "value": 28116.56,
+          "totalValueTwd": 604283395876.0,
+          "available_at": "2025-11-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-05",
+          "value": 27717.06,
+          "totalValueTwd": 619346788683.0,
+          "available_at": "2025-11-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-06",
+          "value": 27899.45,
+          "totalValueTwd": 514272235406.0,
+          "available_at": "2025-11-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-07",
+          "value": 27651.41,
+          "totalValueTwd": 486727226387.0,
+          "available_at": "2025-11-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-10",
+          "value": 27869.51,
+          "totalValueTwd": 504213278890.0,
+          "available_at": "2025-11-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-11",
+          "value": 27784.95,
+          "totalValueTwd": 584494820328.0,
+          "available_at": "2025-11-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-12",
+          "value": 27947.09,
+          "totalValueTwd": 576091990790.0,
+          "available_at": "2025-11-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-13",
+          "value": 27903.56,
+          "totalValueTwd": 674189961874.0,
+          "available_at": "2025-11-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-14",
+          "value": 27397.5,
+          "totalValueTwd": 614575227909.0,
+          "available_at": "2025-11-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-17",
+          "value": 27447.31,
+          "totalValueTwd": 547722102923.0,
+          "available_at": "2025-11-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-18",
+          "value": 26756.12,
+          "totalValueTwd": 672757035089.0,
+          "available_at": "2025-11-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-19",
+          "value": 26580.12,
+          "totalValueTwd": 516180089038.0,
+          "available_at": "2025-11-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-20",
+          "value": 27426.36,
+          "totalValueTwd": 592368253864.0,
+          "available_at": "2025-11-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-21",
+          "value": 26434.94,
+          "totalValueTwd": 581860848616.0,
+          "available_at": "2025-11-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-24",
+          "value": 26504.24,
+          "totalValueTwd": 749163116671.0,
+          "available_at": "2025-11-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-25",
+          "value": 26912.17,
+          "totalValueTwd": 490750703418.0,
+          "available_at": "2025-11-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-26",
+          "value": 27409.54,
+          "totalValueTwd": 523531629362.0,
+          "available_at": "2025-11-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-27",
+          "value": 27554.53,
+          "totalValueTwd": 506517208172.0,
+          "available_at": "2025-11-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-11-28",
+          "value": 27626.48,
+          "totalValueTwd": 489885964092.0,
+          "available_at": "2025-11-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        },
+        {
+          "date": "2025-12-01",
+          "value": 27342.53,
+          "totalValueTwd": 493440574126.0,
+          "available_at": "2025-12-01T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-02",
+          "value": 27564.27,
+          "totalValueTwd": 486538825279.0,
+          "available_at": "2025-12-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-03",
+          "value": 27793.04,
+          "totalValueTwd": 457284590648.0,
+          "available_at": "2025-12-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-04",
+          "value": 27795.71,
+          "totalValueTwd": 397985953488.0,
+          "available_at": "2025-12-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-05",
+          "value": 27980.89,
+          "totalValueTwd": 457238821346.0,
+          "available_at": "2025-12-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-08",
+          "value": 28303.78,
+          "totalValueTwd": 438297179091.0,
+          "available_at": "2025-12-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-09",
+          "value": 28182.6,
+          "totalValueTwd": 524525111897.0,
+          "available_at": "2025-12-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-10",
+          "value": 28400.73,
+          "totalValueTwd": 509141432257.0,
+          "available_at": "2025-12-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-11",
+          "value": 28024.75,
+          "totalValueTwd": 537128803314.0,
+          "available_at": "2025-12-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-12",
+          "value": 28198.02,
+          "totalValueTwd": 488652979581.0,
+          "available_at": "2025-12-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-15",
+          "value": 27866.94,
+          "totalValueTwd": 451740486315.0,
+          "available_at": "2025-12-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-16",
+          "value": 27536.66,
+          "totalValueTwd": 547186167710.0,
+          "available_at": "2025-12-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-17",
+          "value": 27525.17,
+          "totalValueTwd": 524829243071.0,
+          "available_at": "2025-12-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-18",
+          "value": 27468.53,
+          "totalValueTwd": 460035955277.0,
+          "available_at": "2025-12-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-19",
+          "value": 27696.35,
+          "totalValueTwd": 568327509178.0,
+          "available_at": "2025-12-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-22",
+          "value": 28149.64,
+          "totalValueTwd": 504472490831.0,
+          "available_at": "2025-12-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-23",
+          "value": 28310.47,
+          "totalValueTwd": 431994260374.0,
+          "available_at": "2025-12-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-24",
+          "value": 28371.98,
+          "totalValueTwd": 439061668896.0,
+          "available_at": "2025-12-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-26",
+          "value": 28556.02,
+          "totalValueTwd": 443994479984.0,
+          "available_at": "2025-12-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-29",
+          "value": 28810.89,
+          "totalValueTwd": 469061962836.0,
+          "available_at": "2025-12-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-30",
+          "value": 28707.13,
+          "totalValueTwd": 469871782250.0,
+          "available_at": "2025-12-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2025-12-31",
+          "value": 28963.6,
+          "totalValueTwd": 548425314258.0,
+          "available_at": "2025-12-31T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
+        },
+        {
+          "date": "2026-01-02",
+          "value": 29349.81,
+          "totalValueTwd": 669781989470.0,
+          "available_at": "2026-01-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-05",
+          "value": 30105.04,
+          "totalValueTwd": 800793653955.0,
+          "available_at": "2026-01-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-06",
+          "value": 30576.3,
+          "totalValueTwd": 763236739665.0,
+          "available_at": "2026-01-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-07",
+          "value": 30435.47,
+          "totalValueTwd": 881736707216.0,
+          "available_at": "2026-01-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-08",
+          "value": 30360.55,
+          "totalValueTwd": 759270755036.0,
+          "available_at": "2026-01-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-09",
+          "value": 30288.96,
+          "totalValueTwd": 704371387415.0,
+          "available_at": "2026-01-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-12",
+          "value": 30567.29,
+          "totalValueTwd": 626408176303.0,
+          "available_at": "2026-01-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-13",
+          "value": 30707.22,
+          "totalValueTwd": 749179436618.0,
+          "available_at": "2026-01-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-14",
+          "value": 30941.78,
+          "totalValueTwd": 681983353722.0,
+          "available_at": "2026-01-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-15",
+          "value": 30810.58,
+          "totalValueTwd": 671953720007.0,
+          "available_at": "2026-01-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-16",
+          "value": 31408.7,
+          "totalValueTwd": 851452408675.0,
+          "available_at": "2026-01-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-19",
+          "value": 31639.29,
+          "totalValueTwd": 823428003269.0,
+          "available_at": "2026-01-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-20",
+          "value": 31759.99,
+          "totalValueTwd": 799639371793.0,
+          "available_at": "2026-01-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-21",
+          "value": 31246.37,
+          "totalValueTwd": 899309076186.0,
+          "available_at": "2026-01-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-22",
+          "value": 31746.08,
+          "totalValueTwd": 814595841360.0,
+          "available_at": "2026-01-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-23",
+          "value": 31961.51,
+          "totalValueTwd": 818428930073.0,
+          "available_at": "2026-01-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-26",
+          "value": 32064.52,
+          "totalValueTwd": 747339306040.0,
+          "available_at": "2026-01-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-27",
+          "value": 32317.92,
+          "totalValueTwd": 817604546187.0,
+          "available_at": "2026-01-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-28",
+          "value": 32803.82,
+          "totalValueTwd": 853922428449.0,
+          "available_at": "2026-01-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-29",
+          "value": 32536.27,
+          "totalValueTwd": 959652045839.0,
+          "available_at": "2026-01-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-01-30",
+          "value": 32063.75,
+          "totalValueTwd": 941320964545.0,
+          "available_at": "2026-01-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json"
+        },
+        {
+          "date": "2026-02-02",
+          "value": 31624.03,
+          "totalValueTwd": 771419543919.0,
+          "available_at": "2026-02-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-03",
+          "value": 32195.36,
+          "totalValueTwd": 821574120123.0,
+          "available_at": "2026-02-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-04",
+          "value": 32289.81,
+          "totalValueTwd": 704644032693.0,
+          "available_at": "2026-02-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-05",
+          "value": 31801.27,
+          "totalValueTwd": 715168705076.0,
+          "available_at": "2026-02-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-06",
+          "value": 31782.92,
+          "totalValueTwd": 700313173141.0,
+          "available_at": "2026-02-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-09",
+          "value": 32404.62,
+          "totalValueTwd": 653957736705.0,
+          "available_at": "2026-02-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-10",
+          "value": 33072.97,
+          "totalValueTwd": 678490714672.0,
+          "available_at": "2026-02-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-11",
+          "value": 33605.71,
+          "totalValueTwd": 699292298413.0,
+          "available_at": "2026-02-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-23",
+          "value": 33773.26,
+          "totalValueTwd": 949992767170.0,
+          "available_at": "2026-02-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-24",
+          "value": 34700.82,
+          "totalValueTwd": 861808912768.0,
+          "available_at": "2026-02-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-25",
+          "value": 35413.07,
+          "totalValueTwd": 1020570870136.0,
+          "available_at": "2026-02-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-02-26",
+          "value": 35414.49,
+          "totalValueTwd": 1207836722507.0,
+          "available_at": "2026-02-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json"
+        },
+        {
+          "date": "2026-03-02",
+          "value": 35095.09,
+          "totalValueTwd": 1014040137978.0,
+          "available_at": "2026-03-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-03",
+          "value": 34323.65,
+          "totalValueTwd": 1113233319063.0,
+          "available_at": "2026-03-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-04",
+          "value": 32828.88,
+          "totalValueTwd": 1099338575770.0,
+          "available_at": "2026-03-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-05",
+          "value": 33672.94,
+          "totalValueTwd": 793545602327.0,
+          "available_at": "2026-03-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-06",
+          "value": 33599.54,
+          "totalValueTwd": 655472934511.0,
+          "available_at": "2026-03-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-09",
+          "value": 32110.42,
+          "totalValueTwd": 868304737884.0,
+          "available_at": "2026-03-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-10",
+          "value": 32771.87,
+          "totalValueTwd": 728225719000.0,
+          "available_at": "2026-03-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-11",
+          "value": 34114.19,
+          "totalValueTwd": 693435834178.0,
+          "available_at": "2026-03-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-12",
+          "value": 33581.86,
+          "totalValueTwd": 784007384475.0,
+          "available_at": "2026-03-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-13",
+          "value": 33400.32,
+          "totalValueTwd": 752682671944.0,
+          "available_at": "2026-03-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-16",
+          "value": 33342.51,
+          "totalValueTwd": 755420348265.0,
+          "available_at": "2026-03-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-17",
+          "value": 33836.57,
+          "totalValueTwd": 846176534881.0,
+          "available_at": "2026-03-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-18",
+          "value": 34348.58,
+          "totalValueTwd": 924101194833.0,
+          "available_at": "2026-03-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-19",
+          "value": 33689.68,
+          "totalValueTwd": 893918756213.0,
+          "available_at": "2026-03-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-20",
+          "value": 33543.88,
+          "totalValueTwd": 1004234872968.0,
+          "available_at": "2026-03-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-23",
+          "value": 32722.5,
+          "totalValueTwd": 712578117331.0,
+          "available_at": "2026-03-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-24",
+          "value": 32612.24,
+          "totalValueTwd": 690091065536.0,
+          "available_at": "2026-03-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-25",
+          "value": 33439.11,
+          "totalValueTwd": 652340765184.0,
+          "available_at": "2026-03-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-26",
+          "value": 33337.62,
+          "totalValueTwd": 766599119592.0,
+          "available_at": "2026-03-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-27",
+          "value": 33112.59,
+          "totalValueTwd": 658273529008.0,
+          "available_at": "2026-03-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-30",
+          "value": 32518.16,
+          "totalValueTwd": 678152191949.0,
+          "available_at": "2026-03-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 31722.99,
+          "totalValueTwd": 882453969577.0,
+          "available_at": "2026-03-31T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json"
+        },
+        {
+          "date": "2026-04-01",
+          "value": 33174.82,
+          "totalValueTwd": 652608970719.0,
+          "available_at": "2026-04-01T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-02",
+          "value": 32572.43,
+          "totalValueTwd": 702608705100.0,
+          "available_at": "2026-04-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-07",
+          "value": 33229.82,
+          "totalValueTwd": 584692254383.0,
+          "available_at": "2026-04-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-08",
+          "value": 34761.38,
+          "totalValueTwd": 894100450046.0,
+          "available_at": "2026-04-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-09",
+          "value": 34861.16,
+          "totalValueTwd": 872275954561.0,
+          "available_at": "2026-04-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-10",
+          "value": 35417.83,
+          "totalValueTwd": 871808149506.0,
+          "available_at": "2026-04-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-13",
+          "value": 35457.29,
+          "totalValueTwd": 805701457540.0,
+          "available_at": "2026-04-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-14",
+          "value": 36296.12,
+          "totalValueTwd": 1017277556839.0,
+          "available_at": "2026-04-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-15",
+          "value": 36722.14,
+          "totalValueTwd": 1025905609552.0,
+          "available_at": "2026-04-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-16",
+          "value": 37132.02,
+          "totalValueTwd": 927314900440.0,
+          "available_at": "2026-04-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-17",
+          "value": 36804.34,
+          "totalValueTwd": 985525733386.0,
+          "available_at": "2026-04-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-20",
+          "value": 36958.8,
+          "totalValueTwd": 960963966853.0,
+          "available_at": "2026-04-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-21",
+          "value": 37605.11,
+          "totalValueTwd": 1021704705351.0,
+          "available_at": "2026-04-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-22",
+          "value": 37878.47,
+          "totalValueTwd": 979876044142.0,
+          "available_at": "2026-04-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-23",
+          "value": 37714.15,
+          "totalValueTwd": 1460103003620.0,
+          "available_at": "2026-04-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-24",
+          "value": 38932.4,
+          "totalValueTwd": 1081153827550.0,
+          "available_at": "2026-04-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-27",
+          "value": 39616.63,
+          "totalValueTwd": 1248027623513.0,
+          "available_at": "2026-04-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-28",
+          "value": 39521.73,
+          "totalValueTwd": 1057488155712.0,
+          "available_at": "2026-04-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-29",
+          "value": 39303.5,
+          "totalValueTwd": 915272695535.0,
+          "available_at": "2026-04-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-04-30",
+          "value": 38926.63,
+          "totalValueTwd": 1074901891496.0,
+          "available_at": "2026-04-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json"
+        },
+        {
+          "date": "2026-05-04",
+          "value": 40705.14,
+          "totalValueTwd": 1051315643566.0,
+          "available_at": "2026-05-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-05",
+          "value": 40769.29,
+          "totalValueTwd": 1049334722789.0,
+          "available_at": "2026-05-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-06",
+          "value": 41138.85,
+          "totalValueTwd": 1524012557672.0,
+          "available_at": "2026-05-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-07",
+          "value": 41933.78,
+          "totalValueTwd": 1246902674041.0,
+          "available_at": "2026-05-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-08",
+          "value": 41603.94,
+          "totalValueTwd": 1305390328230.0,
+          "available_at": "2026-05-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-11",
+          "value": 41790.06,
+          "totalValueTwd": 1170487539244.0,
+          "available_at": "2026-05-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-12",
+          "value": 41898.32,
+          "totalValueTwd": 1446228503722.0,
+          "available_at": "2026-05-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-13",
+          "value": 41374.5,
+          "totalValueTwd": 1265792083975.0,
+          "available_at": "2026-05-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-14",
+          "value": 41751.75,
+          "totalValueTwd": 1275384785248.0,
+          "available_at": "2026-05-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-15",
+          "value": 41172.36,
+          "totalValueTwd": 1374865492241.0,
+          "available_at": "2026-05-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-18",
+          "value": 40891.82,
+          "totalValueTwd": 1042046645948.0,
+          "available_at": "2026-05-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-19",
+          "value": 40175.56,
+          "totalValueTwd": 1151219413754.0,
+          "available_at": "2026-05-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-20",
+          "value": 40020.82,
+          "totalValueTwd": 1027552700623.0,
+          "available_at": "2026-05-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-21",
+          "value": 41368.21,
+          "totalValueTwd": 1047623792398.0,
+          "available_at": "2026-05-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-22",
+          "value": 42267.97,
+          "totalValueTwd": 1236888820897.0,
+          "available_at": "2026-05-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-25",
+          "value": 43644.4,
+          "totalValueTwd": 1352710348031.0,
+          "available_at": "2026-05-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-26",
+          "value": 43525.37,
+          "totalValueTwd": 1549710749032.0,
+          "available_at": "2026-05-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-27",
+          "value": 44256.8,
+          "totalValueTwd": 1630077580758.0,
+          "available_at": "2026-05-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-28",
+          "value": 43636.44,
+          "totalValueTwd": 1670718874089.0,
+          "available_at": "2026-05-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-05-29",
+          "value": 44732.94,
+          "totalValueTwd": 1916952445914.0,
+          "available_at": "2026-05-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json"
+        },
+        {
+          "date": "2026-06-01",
+          "value": 45337.91,
+          "totalValueTwd": 1611133989740.0,
+          "available_at": "2026-06-01T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-02",
+          "value": 45557.31,
+          "totalValueTwd": 1696398095158.0,
+          "available_at": "2026-06-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-03",
+          "value": 46459.16,
+          "totalValueTwd": 1517535663789.0,
+          "available_at": "2026-06-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-04",
+          "value": 45677.46,
+          "totalValueTwd": 1325597743625.0,
+          "available_at": "2026-06-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-05",
+          "value": 45070.94,
+          "totalValueTwd": 1319821926499.0,
+          "available_at": "2026-06-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-08",
+          "value": 43502.78,
+          "totalValueTwd": 1216574603939.0,
+          "available_at": "2026-06-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-09",
+          "value": 44704.44,
+          "totalValueTwd": 1224062987846.0,
+          "available_at": "2026-06-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-10",
+          "value": 43225.54,
+          "totalValueTwd": 1424069567256.0,
+          "available_at": "2026-06-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-11",
+          "value": 43149.46,
+          "totalValueTwd": 1338516691099.0,
+          "available_at": "2026-06-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-12",
+          "value": 44169.04,
+          "totalValueTwd": 1169186958350.0,
+          "available_at": "2026-06-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-15",
+          "value": 45396.99,
+          "totalValueTwd": 1115744351199.0,
+          "available_at": "2026-06-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-16",
+          "value": 45809.19,
+          "totalValueTwd": 1262185518120.0,
+          "available_at": "2026-06-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-17",
+          "value": 45877.39,
+          "totalValueTwd": 1154595951473.0,
+          "available_at": "2026-06-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-18",
+          "value": 46465.2,
+          "totalValueTwd": 1606195402305.0,
+          "available_at": "2026-06-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-22",
+          "value": 47741.51,
+          "totalValueTwd": 1515817959773.0,
+          "available_at": "2026-06-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-23",
+          "value": 47100.65,
+          "totalValueTwd": 1672355337665.0,
+          "available_at": "2026-06-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-24",
+          "value": 46043.6,
+          "totalValueTwd": 1539046268153.0,
+          "available_at": "2026-06-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-25",
+          "value": 46255.26,
+          "totalValueTwd": 1368076901597.0,
+          "available_at": "2026-06-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-26",
+          "value": 44571.76,
+          "totalValueTwd": 1672832488417.0,
+          "available_at": "2026-06-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-29",
+          "value": 44999.9,
+          "totalValueTwd": 1045439448015.0,
+          "available_at": "2026-06-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-06-30",
+          "value": 46125.91,
+          "totalValueTwd": 1266062228020.0,
+          "available_at": "2026-06-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json"
+        },
+        {
+          "date": "2026-07-01",
+          "value": 47018.99,
+          "totalValueTwd": 1367817795171.0,
+          "available_at": "2026-07-01T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-02",
+          "value": 46744.16,
+          "totalValueTwd": 1083583417368.0,
+          "available_at": "2026-07-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-03",
+          "value": 46780.62,
+          "totalValueTwd": 1078028137102.0,
+          "available_at": "2026-07-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-06",
+          "value": 46556.39,
+          "totalValueTwd": 1064431906064.0,
+          "available_at": "2026-07-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-07",
+          "value": 45479.11,
+          "totalValueTwd": 1228119421876.0,
+          "available_at": "2026-07-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-08",
+          "value": 45734.41,
+          "totalValueTwd": 1004560446696.0,
+          "available_at": "2026-07-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-09",
+          "value": 45354.61,
+          "totalValueTwd": 996789429935.0,
+          "available_at": "2026-07-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-13",
+          "value": 45380.52,
+          "totalValueTwd": 1067662107060.0,
+          "available_at": "2026-07-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-14",
+          "value": 44737.95,
+          "totalValueTwd": 1245206538568.0,
+          "available_at": "2026-07-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-15",
+          "value": 45631.59,
+          "totalValueTwd": 1024385500649.0,
+          "available_at": "2026-07-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-16",
+          "value": 45624.98,
+          "totalValueTwd": 933180942503.0,
+          "available_at": "2026-07-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-17",
+          "value": 42671.27,
+          "totalValueTwd": 1333156652944.0,
+          "available_at": "2026-07-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-20",
+          "value": 42449.7,
+          "totalValueTwd": 1041457434398.0,
+          "available_at": "2026-07-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-21",
+          "value": 44232.87,
+          "totalValueTwd": 866251695004.0,
+          "available_at": "2026-07-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-22",
+          "value": 44825.78,
+          "totalValueTwd": 1025958396323.0,
+          "available_at": "2026-07-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-23",
+          "value": 44850.81,
+          "totalValueTwd": 930612067733.0,
+          "available_at": "2026-07-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-24",
+          "value": 43654.84,
+          "totalValueTwd": 827129512226.0,
+          "available_at": "2026-07-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-27",
+          "value": 43634.19,
+          "totalValueTwd": 747647200740.0,
+          "available_at": "2026-07-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-28",
+          "value": 41603.36,
+          "totalValueTwd": 872574999972.0,
+          "available_at": "2026-07-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-29",
+          "value": 40039.18,
+          "totalValueTwd": 1149185294964.0,
+          "available_at": "2026-07-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-30",
+          "value": 39933.3,
+          "totalValueTwd": 1146937829185.0,
+          "available_at": "2026-07-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-07-31",
+          "value": 43119.75,
+          "totalValueTwd": 887732405136.0,
+          "available_at": "2026-07-31T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json"
+        },
+        {
+          "date": "2026-08-03",
+          "value": 43386.41,
+          "totalValueTwd": 885506043091.0,
+          "available_at": "2026-08-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-04",
+          "value": 43360.66,
+          "totalValueTwd": 1087045875836.0,
+          "available_at": "2026-08-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-05",
+          "value": 44611.6,
+          "totalValueTwd": 1200212510521.0,
+          "available_at": "2026-08-05T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-06",
+          "value": 44396.7,
+          "totalValueTwd": 974054973424.0,
+          "available_at": "2026-08-06T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-07",
+          "value": 44225.91,
+          "totalValueTwd": 850815189087.0,
+          "available_at": "2026-08-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-10",
+          "value": 44928.76,
+          "totalValueTwd": 880440723750.0,
+          "available_at": "2026-08-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-11",
+          "value": 45120.72,
+          "totalValueTwd": 902052207533.0,
+          "available_at": "2026-08-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-12",
+          "value": 45518.07,
+          "totalValueTwd": 892659784922.0,
+          "available_at": "2026-08-12T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-13",
+          "value": 46021.48,
+          "totalValueTwd": 1104024642159.0,
+          "available_at": "2026-08-13T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-14",
+          "value": 45811.01,
+          "totalValueTwd": 1109746702006.0,
+          "available_at": "2026-08-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-17",
+          "value": 45857.27,
+          "totalValueTwd": 981055134845.0,
+          "available_at": "2026-08-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-18",
+          "value": 45308.68,
+          "totalValueTwd": 1007881760816.0,
+          "available_at": "2026-08-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-19",
+          "value": 44719.35,
+          "totalValueTwd": 890269743542.0,
+          "available_at": "2026-08-19T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-20",
+          "value": 44933.74,
+          "totalValueTwd": 834412514041.0,
+          "available_at": "2026-08-20T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-21",
+          "value": 45224.29,
+          "totalValueTwd": 754905335886.0,
+          "available_at": "2026-08-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-24",
+          "value": 44762.32,
+          "totalValueTwd": 656280679689.0,
+          "available_at": "2026-08-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-25",
+          "value": 45169.46,
+          "totalValueTwd": 724258445490.0,
+          "available_at": "2026-08-25T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-26",
+          "value": 45832.62,
+          "totalValueTwd": 843092483357.0,
+          "available_at": "2026-08-26T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-27",
+          "value": 45975.22,
+          "totalValueTwd": 967466055186.0,
+          "available_at": "2026-08-27T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-28",
+          "value": 46331.45,
+          "totalValueTwd": 1068985392591.0,
+          "available_at": "2026-08-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-08-31",
+          "value": 46128.47,
+          "totalValueTwd": 1289228143090.0,
+          "available_at": "2026-08-31T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 46948.72,
+          "totalValueTwd": 1187571567117.0,
+          "available_at": "2026-09-01T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-02",
+          "value": 46164.72,
+          "totalValueTwd": 976499979054.0,
+          "available_at": "2026-09-02T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-03",
+          "value": 45857.66,
+          "totalValueTwd": 993261606190.0,
+          "available_at": "2026-09-03T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-04",
+          "value": 46551.13,
+          "totalValueTwd": 858244966564.0,
+          "available_at": "2026-09-04T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-07",
+          "value": 47326.27,
+          "totalValueTwd": 997944843239.0,
+          "available_at": "2026-09-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-08",
+          "value": 47105.78,
+          "totalValueTwd": 922658079092.0,
+          "available_at": "2026-09-08T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-09",
+          "value": 47183.36,
+          "totalValueTwd": 815976678108.0,
+          "available_at": "2026-09-09T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-10",
+          "value": 46940.49,
+          "totalValueTwd": 750742811639.0,
+          "available_at": "2026-09-10T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-11",
+          "value": 46184.85,
+          "totalValueTwd": 762245189934.0,
+          "available_at": "2026-09-11T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-14",
+          "value": 45862.52,
+          "totalValueTwd": 665316266033.0,
+          "available_at": "2026-09-14T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-15",
+          "value": 45511.49,
+          "totalValueTwd": 634706804618.0,
+          "available_at": "2026-09-15T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-16",
+          "value": 45848.9,
+          "totalValueTwd": 675969528562.0,
+          "available_at": "2026-09-16T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-17",
+          "value": 46288.0,
+          "totalValueTwd": 866619179411.0,
+          "available_at": "2026-09-17T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-18",
+          "value": 47180.75,
+          "totalValueTwd": 1142321910407.0,
+          "available_at": "2026-09-18T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-21",
+          "value": 47718.84,
+          "totalValueTwd": 866817533778.0,
+          "available_at": "2026-09-21T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-22",
+          "value": 47800.17,
+          "totalValueTwd": 1078776313348.0,
+          "available_at": "2026-09-22T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-23",
+          "value": 48157.29,
+          "totalValueTwd": 894650683140.0,
+          "available_at": "2026-09-23T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-24",
+          "value": 48024.6,
+          "totalValueTwd": 775591428171.0,
+          "available_at": "2026-09-24T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-29",
+          "value": 47631.96,
+          "totalValueTwd": 836144707733.0,
+          "available_at": "2026-09-29T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 47940.13,
+          "totalValueTwd": 921492702613.0,
+          "available_at": "2026-09-30T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json"
+        },
         {
           "date": "2026-10-01",
           "value": 48353.49,
@@ -297,14 +1844,25 @@
       "sources": [
         "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
         "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261101&response=json",
-        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261001&response=json"
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261001&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260901&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260801&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260701&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260601&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260501&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260401&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json",
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
       ],
       "provider": "TWSE official FMTQIK | TAIEX price index",
       "market": "TW",
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-01T11:11:18.734374+00:00"
+      "fetched_at": "2026-12-01T18:31:20.322285+00:00"
     },
     "SP500": {
       "history": [
@@ -814,7 +2372,7 @@
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-01T11:11:18.734374+00:00"
+      "fetched_at": "2026-12-01T18:31:20.322285+00:00"
     },
     "NASDAQCOM": {
       "history": [
@@ -1324,7 +2882,7 @@
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-01T11:11:18.734374+00:00"
+      "fetched_at": "2026-12-01T18:31:20.322285+00:00"
     },
     "SOX": {
       "history": [
@@ -1837,7 +3395,7 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-01T11:11:18.734374+00:00"
+      "fetched_at": "2026-12-01T18:31:20.322285+00:00"
     }
   },
   "errors": [],
@@ -2007,24 +3565,25 @@
       },
       {
         "date": "2026-12-01",
-        "fetched_at": "2026-12-01T11:11:18.734374+00:00",
+        "fetched_at": "2026-12-01T18:31:20.322285+00:00",
         "totalValueTwd": 1042833122430.0,
-        "status": "partial",
+        "status": "ok",
         "sources": [
           "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
           "https://www.twse.com.tw/fund/BFI82U?dayDate=20261201&type=day&response=json",
           "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261201&selectType=All&response=json"
         ],
         "scope": "TWSE_all_listed_securities",
-        "investmentTrustNetTwd": 23832850500.0,
-        "foreignNetTwd": 1698185646.0,
-        "errors": [
-          "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261201&selectType=All&response=json: TWTB4U matched buy/sell amount columns absent"
-        ]
+        "investmentTrustNetTwd": 24583825888.0,
+        "foreignNetTwd": 1760685646.0,
+        "dayTradeBuyTwd": 475652534080.0,
+        "dayTradeSellTwd": 477518482370.0,
+        "dayTradeValueTwd": 476585508225.0,
+        "nonDayTradeValueTwd": 566247614205.0
       }
     ],
     "scope": "TWSE_all_listed_securities",
     "method": "nonDayTradeValueTwd = FMTQIK total value minus (TWTB4U day-trade buy value + sell value)/2; institutions are BFI82U net TWD"
   },
-  "status": "partial"
+  "status": "ok"
 }
