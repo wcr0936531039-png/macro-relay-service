@@ -49,6 +49,14 @@ class HistoryContractTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             cross.parse_sox_yahoo(payload, "https://query1.finance.yahoo.com/test")
 
+    def test_history_limit_default_and_taiwan(self):
+        points = [{"date": f"2025-{m:02d}-{d:02d}", "value": 100 + m + d, "available_at": "2025-01-01T05:30:00+00:00"} for m in range(1, 13) for d in range(1, 29)]
+        self.assertEqual(len(cross.unique_points(points)), 100)
+        kept = cross.unique_points(points, cross.TW_POINTS)
+        self.assertEqual(len(kept), 300)
+        self.assertEqual(kept[-1]["date"], "2025-12-28")
+        self.assertGreaterEqual(cross.TW_MONTHS * 20, 241, "14 個月足夠 241 個交易日（年線與前一日年線）")
+
     def test_conflicting_duplicate_prices_rejected(self):
         point = {"date": "2026-09-01", "value": 100, "available_at": "2026-09-01T05:30:00+00:00"}
         with self.assertRaises(ValueError):

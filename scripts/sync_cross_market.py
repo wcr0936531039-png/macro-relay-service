@@ -78,14 +78,14 @@ def fetch_json(url):
     return json.loads(fetch_text(url))
 
 
-def unique_points(points):
+def unique_points(points, limit=100):
     by_day = {}
     for point in points:
         if iso_date(point.get("date")) and number(point.get("value")) is not None and point["value"] > 0 and datetime.fromisoformat(point["available_at"]) <= NOW:
             if point["date"] in by_day and by_day[point["date"]]["value"] != point["value"]:
                 raise ValueError("conflicting duplicate closing price")
             by_day[point["date"]] = point
-    return sorted(by_day.values(), key=lambda p: p["date"])[-100:]
+    return sorted(by_day.values(), key=lambda p: p["date"])[-limit:]
 
 
 def fred_history(sid):
@@ -118,9 +118,15 @@ def twse_month(payload, source):
     return points
 
 
+# 2026-12-01（擁有者「可以」；網站 v266 大盤數字區）：台股多抓到 14 個月，保留最近 300 個交易日，網站才算得出 60 日線、年線（240 日）和一年內高點。
+# 美股三個指數照舊 100 筆；FMTQIK 每個月一個網址，一次多 11 個請求。
+TW_MONTHS = 14
+TW_POINTS = 300
+
+
 def taiwan_history():
     points, warnings, sources = [], [], []
-    for offset in range(3):
+    for offset in range(TW_MONTHS):
         month = NOW.year * 12 + NOW.month - 1 - offset
         y, m = divmod(month, 12)
         compact = f"{y}{m + 1:02d}01"
@@ -130,7 +136,7 @@ def taiwan_history():
             sources.append(url)
         except Exception as error:
             warnings.append(f"{compact}: {error}")
-    return {"history": unique_points(points), "source": sources[0] if sources else "https://www.twse.com.tw/", "sources": sources, "provider": "TWSE official FMTQIK | TAIEX price index", "market": "TW", "unit": "index_points", "warnings": warnings}
+    return {"history": unique_points(points, TW_POINTS), "source": sources[0] if sources else "https://www.twse.com.tw/", "sources": sources, "provider": "TWSE official FMTQIK | TAIEX price index", "market": "TW", "unit": "index_points", "warnings": warnings}
 
 
 def parse_sox_nasdaq(body, source):
