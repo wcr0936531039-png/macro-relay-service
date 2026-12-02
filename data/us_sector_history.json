@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T21:57:44.347642+00:00",
+  "generated_at": "2026-12-02T18:25:50.203358+00:00",
   "source": "Yahoo Finance chart API (unofficial)",
   "histories": {
     "SPY": [
@@ -255,6 +255,10 @@
       {
         "date": "2026-12-01",
         "close": 739.049988
+      },
+      {
+        "date": "2026-12-02",
+        "close": 740.159973
       }
     ],
     "XLK": [
@@ -509,6 +513,10 @@
       {
         "date": "2026-12-01",
         "close": 165.539993
+      },
+      {
+        "date": "2026-12-02",
+        "close": 164.464996
       }
     ],
     "XLC": [
@@ -763,6 +771,10 @@
       {
         "date": "2026-12-01",
         "close": 110.889999
+      },
+      {
+        "date": "2026-12-02",
+        "close": 110.650002
       }
     ],
     "XLY": [
@@ -1017,6 +1029,10 @@
       {
         "date": "2026-12-01",
         "close": 121.410004
+      },
+      {
+        "date": "2026-12-02",
+        "close": 121.610001
       }
     ],
     "XLP": [
@@ -1271,6 +1287,10 @@
       {
         "date": "2026-12-01",
         "close": 90.519997
+      },
+      {
+        "date": "2026-12-02",
+        "close": 91.808998
       }
     ],
     "XLF": [
@@ -1525,6 +1545,10 @@
       {
         "date": "2026-12-01",
         "close": 56.84
+      },
+      {
+        "date": "2026-12-02",
+        "close": 57.375
       }
     ],
     "XLI": [
@@ -1779,6 +1803,10 @@
       {
         "date": "2026-12-01",
         "close": 170.020004
+      },
+      {
+        "date": "2026-12-02",
+        "close": 171.255005
       }
     ],
     "XLV": [
@@ -2033,6 +2061,10 @@
       {
         "date": "2026-12-01",
         "close": 180.789993
+      },
+      {
+        "date": "2026-12-02",
+        "close": 183.559998
       }
     ],
     "XLE": [
@@ -2287,6 +2319,10 @@
       {
         "date": "2026-12-01",
         "close": 63.09
+      },
+      {
+        "date": "2026-12-02",
+        "close": 63.77562
       }
     ],
     "XLB": [
@@ -2541,6 +2577,10 @@
       {
         "date": "2026-12-01",
         "close": 51.700001
+      },
+      {
+        "date": "2026-12-02",
+        "close": 51.674999
       }
     ],
     "XLU": [
@@ -2795,6 +2835,10 @@
       {
         "date": "2026-12-01",
         "close": 43.889999
+      },
+      {
+        "date": "2026-12-02",
+        "close": 44.610001
       }
     ],
     "XLRE": [
@@ -3049,69 +3093,73 @@
       {
         "date": "2026-12-01",
         "close": 43.560001
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.814999
       }
     ]
   },
   "status": {
     "SPY": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLK": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLC": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLY": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLP": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLF": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLI": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLV": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLE": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLB": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLU": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     },
     "XLRE": {
       "status": "ok",
-      "observed_at": "2026-12-01",
-      "count": 63
+      "observed_at": "2026-12-02",
+      "count": 64
     }
   }
 }
