@@ -1,610 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-27T21:40:03.805Z",
+  "generated_at": "2026-12-02T11:21:27.196Z",
   "stocks": {
     "2404": {
       "schema_version": 2,
       "ticker": "2404",
-      "updated_at": "2026-11-27T21:40:03.805Z",
+      "updated_at": "2026-12-02T11:21:27.196Z",
       "observations": [
         {
           "ticker": "2404",
           "metric": "close",
-          "value": 1060,
-          "observed_at": "2026-11-02",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 714438,
-          "observed_at": "2026-11-02",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 766735295,
-          "observed_at": "2026-11-02",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 1000,
-          "observed_at": "2026-11-03",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 824138,
-          "observed_at": "2026-11-03",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 838274145,
-          "observed_at": "2026-11-03",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 995,
-          "observed_at": "2026-11-04",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1271080,
-          "observed_at": "2026-11-04",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1257856289,
-          "observed_at": "2026-11-04",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 956,
-          "observed_at": "2026-11-05",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 2005647,
-          "observed_at": "2026-11-05",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1969935114,
-          "observed_at": "2026-11-05",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 886,
-          "observed_at": "2026-11-06",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 2716474,
-          "observed_at": "2026-11-06",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 2397758553,
-          "observed_at": "2026-11-06",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 930,
-          "observed_at": "2026-11-09",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1227771,
-          "observed_at": "2026-11-09",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1142698155,
-          "observed_at": "2026-11-09",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 948,
-          "observed_at": "2026-11-10",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1190807,
-          "observed_at": "2026-11-10",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1142231854,
-          "observed_at": "2026-11-10",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
           "value": 994,
-          "observed_at": "2026-11-11",
+          "observed_at": "2026-12-01",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         },
         {
           "ticker": "2404",
           "metric": "volume_shares",
-          "value": 956364,
-          "observed_at": "2026-11-11",
+          "value": 1286940,
+          "observed_at": "2026-12-01",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         },
         {
           "ticker": "2404",
           "metric": "turnover_twd",
-          "value": 935976627,
-          "observed_at": "2026-11-11",
+          "value": 1284584717,
+          "observed_at": "2026-12-01",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         },
         {
           "ticker": "2404",
           "metric": "close",
-          "value": 970,
-          "observed_at": "2026-11-12",
+          "value": 966,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         },
         {
           "ticker": "2404",
           "metric": "volume_shares",
-          "value": 762454,
-          "observed_at": "2026-11-12",
+          "value": 1390958,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         },
         {
           "ticker": "2404",
           "metric": "turnover_twd",
-          "value": 755732102,
-          "observed_at": "2026-11-12",
+          "value": 1375194686,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 998,
-          "observed_at": "2026-11-13",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1290144,
-          "observed_at": "2026-11-13",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1310966288,
-          "observed_at": "2026-11-13",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 944,
-          "observed_at": "2026-11-16",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1419058,
-          "observed_at": "2026-11-16",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1380004230,
-          "observed_at": "2026-11-16",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 928,
-          "observed_at": "2026-11-17",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 2137690,
-          "observed_at": "2026-11-17",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1961233886,
-          "observed_at": "2026-11-17",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 927,
-          "observed_at": "2026-11-18",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1711816,
-          "observed_at": "2026-11-18",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1592018796,
-          "observed_at": "2026-11-18",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 897,
-          "observed_at": "2026-11-19",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1291772,
-          "observed_at": "2026-11-19",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1165776766,
-          "observed_at": "2026-11-19",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 817,
-          "observed_at": "2026-11-20",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 2720620,
-          "observed_at": "2026-11-20",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 2263900513,
-          "observed_at": "2026-11-20",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 851,
-          "observed_at": "2026-11-23",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1685389,
-          "observed_at": "2026-11-23",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1410955011,
-          "observed_at": "2026-11-23",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 936,
-          "observed_at": "2026-11-24",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 176988,
-          "observed_at": "2026-11-24",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 165660768,
-          "observed_at": "2026-11-24",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 875,
-          "observed_at": "2026-11-25",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1327679,
-          "observed_at": "2026-11-25",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 1178969437,
-          "observed_at": "2026-11-25",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 910,
-          "observed_at": "2026-11-26",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1076629,
-          "observed_at": "2026-11-26",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 976534769,
-          "observed_at": "2026-11-26",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "close",
-          "value": 928,
-          "observed_at": "2026-11-27",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "volume_shares",
-          "value": 1000327,
-          "observed_at": "2026-11-27",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
-          "status": "ok"
-        },
-        {
-          "ticker": "2404",
-          "metric": "turnover_twd",
-          "value": 925357366,
-          "observed_at": "2026-11-27",
-          "period": "daily",
-          "source": "TWSE official",
-          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2404&response=json",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
         }
       ]
@@ -612,13 +72,13 @@
     "5009": {
       "schema_version": 2,
       "ticker": "5009",
-      "updated_at": "2026-11-27T21:40:03.805Z",
+      "updated_at": "2026-12-02T11:21:27.196Z",
       "observations": [
         {
           "ticker": "5009",
           "metric": "close",
-          "value": 28.65,
-          "observed_at": "2026-11-27",
+          "value": 28.45,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -627,8 +87,8 @@
         {
           "ticker": "5009",
           "metric": "volume_shares",
-          "value": 640314,
-          "observed_at": "2026-11-27",
+          "value": 814764,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -637,8 +97,8 @@
         {
           "ticker": "5009",
           "metric": "turnover_twd",
-          "value": 18450879,
-          "observed_at": "2026-11-27",
+          "value": 23363141,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -649,13 +109,13 @@
     "5289": {
       "schema_version": 2,
       "ticker": "5289",
-      "updated_at": "2026-11-27T21:40:03.805Z",
+      "updated_at": "2026-12-02T11:21:27.196Z",
       "observations": [
         {
           "ticker": "5289",
           "metric": "close",
-          "value": 784,
-          "observed_at": "2026-11-27",
+          "value": 874,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -664,8 +124,8 @@
         {
           "ticker": "5289",
           "metric": "volume_shares",
-          "value": 1289710,
-          "observed_at": "2026-11-27",
+          "value": 1984394,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -674,8 +134,8 @@
         {
           "ticker": "5289",
           "metric": "turnover_twd",
-          "value": 1018026857,
-          "observed_at": "2026-11-27",
+          "value": 1778670582,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -686,13 +146,13 @@
     "8299": {
       "schema_version": 2,
       "ticker": "8299",
-      "updated_at": "2026-11-27T21:40:03.805Z",
+      "updated_at": "2026-12-02T11:21:27.196Z",
       "observations": [
         {
           "ticker": "8299",
           "metric": "close",
-          "value": 1580,
-          "observed_at": "2026-11-27",
+          "value": 1770,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -701,8 +161,8 @@
         {
           "ticker": "8299",
           "metric": "volume_shares",
-          "value": 8658200,
-          "observed_at": "2026-11-27",
+          "value": 4001075,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -711,8 +171,8 @@
         {
           "ticker": "8299",
           "metric": "turnover_twd",
-          "value": 14079602300,
-          "observed_at": "2026-11-27",
+          "value": 7274590740,
+          "observed_at": "2026-12-02",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
