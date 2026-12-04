@@ -1,3 +1,7 @@
+# 最新：12/05 06:30 早巡檢 未完成｜Gate 未提供/未提供
+runId 未建立｜completedAt 未提供｜查詢 0 次｜relayImport 未提供（各組未提供）｜等待 未提供
+異常：停在 POST refresh-all，HTTP 403，回應未提供 reason｜主結論變化：未提供
+
 # 最新：12/04 06:42 早巡檢 完成｜Gate 5/5
 runId d73ced36-7db5-4ac0-aec6-773e1f2a15db｜completedAt 2026-12-03T22:42:10.834Z｜查詢 16 次｜relayImport ok（market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 板塊分批 0｜讀回等待 0｜Gate 重試 0｜網站批次輪詢 16
 異常：無｜主結論變化：無
