@@ -1,3 +1,7 @@
+# 最新：12/06 06:29 早巡檢（唯讀）完成｜Gate 未提供/未提供
+runId d73ced36-7db5-4ac0-aec6-773e1f2a15db｜completedAt 2026-12-03T22:42:10.834Z｜查詢 0 次｜relayImport 未提供｜等待 未提供
+異常：最近保存紀錄 status=partial；status 可能推進未完成 checkpoint，依唯讀指示略過｜主結論變化：未提供
+
 # 最新：12/05 12:36 早巡檢（部署後手動補跑）未完成｜Gate 未提供/未提供
 runId 未取得｜completedAt 未提供｜查詢 0 次｜relayImport 未提供（各組未提供）｜等待 未提供
 異常：停在 POST，HTTP 403，Cloudflare 1010 browser_signature_banned；reason、startedAt、lastProgressAt 未提供；錯誤原文前 100 字：{"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx｜主結論變化：未提供
