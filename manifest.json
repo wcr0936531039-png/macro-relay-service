@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "generatedAt": "2026-12-05T03:11:10Z",
+ "window": "morning-no-statistics",
+ "collector": {
+  "repo": "wcr0936531039-png/macro-relay-service",
+  "commit": "adeeee540d3438110c49aa6c31248253635d799d",
+  "run": "47471718060",
+  "siteCollector": "v258"
+ },
+ "parts": [
+  {
+   "name": "series.json",
+   "kind": "series",
+   "sha256": "96ea6366679996eb747d6abc947e5be80f7c9af929878c3ccb233dff43a107a3",
+   "bytes": 19829
+  },
+  {
+   "name": "cpi.json",
+   "kind": "cpi",
+   "sha256": "6c5938cd3e5a953299acb90adcac3ca7b3bf395ddafcba616cca415bc686fa5b",
+   "bytes": 2552
+  },
+  {
+   "name": "sources.json",
+   "kind": "sources",
+   "sha256": "2a1a7b9731e19fa8ed6a62a5fbb8851b1c37454cc76bb5e05010af2c5e788aa2",
+   "bytes": 310246
+  },
+  {
+   "name": "news.json",
+   "kind": "news",
+   "sha256": "83c07fe043dab08ba1025fc8c53753f32e04cbef73410a9be6dc06bc4add75cb",
+   "bytes": 2158
+  },
+  {
+   "name": "statistics.json",
+   "kind": "statistics",
+   "sha256": "b258d5e3168dfd2b43113a9cb1ea26866c24232bafd926eed16aea3c3fc395ca",
+   "bytes": 10282,
+   "carried": true
+  }
+ ],
+ "errors": [
+  {
+   "source": "TWSE-statistics",
+   "error": "skipped: --skip-statistics"
+  },
+  {
+   "source": "BLS-core-CPI",
+   "error": "BLS Current: HTTP Error 403: Forbidden; official API fallback used"
+  },
+  {
+   "source": "official",
+   "error": "結束碼 1"
+  }
+ ],
+ "carried": [
+  {
+   "name": "statistics.json",
+   "date": "2026-12-04",
+   "capturedAt": "2026-12-04T15:25:39.149416+00:00"
+  }
+ ]
+}
