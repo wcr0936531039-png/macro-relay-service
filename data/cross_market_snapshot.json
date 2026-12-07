@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:50:20.400869+00:00",
+  "generated_at": "2026-12-07T20:15:04.283919+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1859,6 +1859,13 @@
           "totalValueTwd": 883371748830.0,
           "available_at": "2026-12-04T05:30:00+00:00",
           "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 38886.28,
+          "totalValueTwd": 691408209105.0,
+          "available_at": "2026-12-07T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json"
         }
       ],
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
@@ -1883,7 +1890,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-05T03:50:20.400869+00:00"
+      "fetched_at": "2026-12-07T20:15:04.283919+00:00"
     },
     "SP500": {
       "history": [
@@ -2388,20 +2395,15 @@
           "available_at": "2026-12-03T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-05-29",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-05-31",
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-05T03:50:20.400869+00:00"
+      "fetched_at": "2026-12-07T20:15:04.283919+00:00"
     },
     "NASDAQCOM": {
       "history": [
-        {
-          "date": "2026-07-15",
-          "value": 26269.23,
-          "available_at": "2026-07-15T20:15:00+00:00"
-        },
         {
           "date": "2026-07-16",
           "value": 25881.95,
@@ -2896,14 +2898,19 @@
           "date": "2026-12-03",
           "value": 24773.02,
           "available_at": "2026-12-03T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 24186.78,
+          "available_at": "2026-12-04T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-05-29",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-05-31",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-05T03:50:20.400869+00:00"
+      "fetched_at": "2026-12-07T20:15:04.283919+00:00"
     },
     "SOX": {
       "history": [
@@ -3404,7 +3411,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 9362.482421875,
+          "value": 9362.48046875,
           "available_at": "2026-12-04T21:15:00+00:00"
         }
       ],
@@ -3416,30 +3423,12 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-05T03:50:20.400869+00:00"
+      "fetched_at": "2026-12-07T20:15:04.283919+00:00"
     }
   },
   "errors": [],
   "flows": {
     "history": [
-      {
-        "date": "2026-11-23",
-        "fetched_at": "2026-11-23T18:43:32.602689+00:00",
-        "totalValueTwd": 1113743193221.0,
-        "status": "ok",
-        "sources": [
-          "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261101&response=json",
-          "https://www.twse.com.tw/fund/BFI82U?dayDate=20261123&type=day&response=json",
-          "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261123&selectType=All&response=json"
-        ],
-        "scope": "TWSE_all_listed_securities",
-        "investmentTrustNetTwd": -4154927586.0,
-        "foreignNetTwd": -28947879995.0,
-        "dayTradeBuyTwd": 475496533190.0,
-        "dayTradeSellTwd": 480031923270.0,
-        "dayTradeValueTwd": 477764228230.0,
-        "nonDayTradeValueTwd": 635978964991.0
-      },
       {
         "date": "2026-11-24",
         "fetched_at": "2026-11-24T18:17:27.316014+00:00",
@@ -3601,6 +3590,24 @@
         "dayTradeSellTwd": 420942968030.0,
         "dayTradeValueTwd": 420720834135.0,
         "nonDayTradeValueTwd": 462650914695.0
+      },
+      {
+        "date": "2026-12-07",
+        "fetched_at": "2026-12-07T20:15:04.283919+00:00",
+        "totalValueTwd": 691408209105.0,
+        "status": "ok",
+        "sources": [
+          "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
+          "https://www.twse.com.tw/fund/BFI82U?dayDate=20261207&type=day&response=json",
+          "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261207&selectType=All&response=json"
+        ],
+        "scope": "TWSE_all_listed_securities",
+        "investmentTrustNetTwd": -6724625597.0,
+        "foreignNetTwd": -10707134361.0,
+        "dayTradeBuyTwd": 306696299080.0,
+        "dayTradeSellTwd": 307293556120.0,
+        "dayTradeValueTwd": 306994927600.0,
+        "nonDayTradeValueTwd": 384413281505.0
       }
     ],
     "scope": "TWSE_all_listed_securities",
