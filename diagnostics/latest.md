@@ -1,3 +1,7 @@
+# 最新：12/07 22:31 晚巡檢（唯讀）未完成｜Gate 未提供/未提供
+runId f091186f-48e9-4962-85bf-b5833f1d71a4（先前巡檢）｜completedAt 未提供｜查詢 0 次｜relayImport ok（market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
+異常：history HTTP 200；先前巡檢 status=updating_research、completedAt 未提供；problems 未提供；status 依唯讀指示未查｜主結論變化：未提供
+
 # 最新：12/07 08:49 早巡檢（唯讀，手動補查）完成｜Gate 未提供/未提供
 runId d73ced36-7db5-4ac0-aec6-773e1f2a15db（先前巡檢）｜completedAt 2026-12-03T22:42:10.834Z｜查詢 0 次｜relayImport ok（market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
 異常：06:30 排程結果為 no_update，未見該輪三行紀錄；本次 history HTTP 200，最近保存的巡檢為 partial。status 可能推進未完成的 checkpoint，已略過｜主結論變化：未提供
