@@ -5,6 +5,7 @@ import pathlib
 import sys
 import urllib.parse
 import urllib.request
+from us_market_calendar import session_settled_utc
 TICKERS=('SPY','XLK','XLC','XLY','XLP','XLF','XLI','XLV','XLE','XLB','XLU','XLRE')
 def fetch(ticker,detail=False):
     url='https://query1.finance.yahoo.com/v8/finance/chart/'+urllib.parse.quote(ticker)+'?range=3mo&interval=1d'
@@ -26,12 +27,22 @@ def fetch(ticker,detail=False):
             dropped.append(day)   # recorded instead of silently skipped (e.g. a null close for the latest bar)
     out=[rows[k] for k in sorted(rows)]
     return {'rows':out,'dropped':dropped} if detail else out
-def build(fetcher=lambda ticker:fetch(ticker,detail=True)):
-    result={'schema_version':1,'generated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'source':'Yahoo Finance chart API (unofficial)','histories':{},'status':{}}
+def settled_only(rows,now):
+    # 美股盤中（或收盤後 15 分鐘內）Yahoo 會給當天還在變的日線；那不是收盤價，不能發布。
+    # 2026-12-09 17:22 UTC（紐約 12:22）一次延遲的排程把盤中價當成 12/09 收盤發布出去。
+    keep,unsettled=[],[]
+    for row in rows:
+        (keep if session_settled_utc(dt.date.fromisoformat(row['date']))<=now else unsettled).append(row)
+    return keep,[row['date'] for row in unsettled]
+def build(fetcher=lambda ticker:fetch(ticker,detail=True),now=None):
+    now=now or dt.datetime.now(dt.timezone.utc)
+    result={'schema_version':1,'generated_at':now.isoformat(),'source':'Yahoo Finance chart API (unofficial)','histories':{},'status':{}}
     for ticker in TICKERS:
         try:
             got=fetcher(ticker)
             rows,dropped=(got['rows'],got['dropped']) if isinstance(got,dict) else (got,[])
+            rows,unsettled=settled_only(rows,now)
+            if unsettled: print(ticker+': unsettled bars excluded '+','.join(unsettled),file=sys.stderr)
             if len(rows)<21: raise ValueError('INSUFFICIENT_HISTORY')
             result['histories'][ticker]=rows
             result['status'][ticker]={'status':'ok','observed_at':rows[-1]['date'],'count':len(rows)}

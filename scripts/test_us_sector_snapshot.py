@@ -65,6 +65,16 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['status'],'UNKNOWN')
         # Before the 10-16 close the 10-15 session is the latest one that must be present.
         self.assertEqual(validate(data,dt.datetime(2026,10,16,19,0,tzinfo=dt.timezone.utc))['status'],'OK')
+    def test_unsettled_session_real_case(self):
+        # 2026-12-09 17:22 UTC（紐約 12:22）發布、最後一列 12/09：那是盤中價，不是收盤
+        data=self.make_data(dt.date(2026,12,9)); data['generated_at']='2026-12-09T17:22:57.470722+00:00'
+        result=validate(data,dt.datetime(2026,12,10,1,30,tzinfo=dt.timezone.utc))
+        self.assertIn('UNSETTLED_SESSION',result['issues'])
+        self.assertEqual(result['status'],'UNKNOWN')
+        data['generated_at']='2026-12-09T23:40:00+00:00'
+        self.assertEqual(validate(data,dt.datetime(2026,12,10,1,30,tzinfo=dt.timezone.utc))['status'],'OK')
+        data['generated_at']='2026-12-09T23:40:00'
+        self.assertIn('INVALID_GENERATED_AT',validate(data,dt.datetime(2026,12,10,1,30,tzinfo=dt.timezone.utc))['issues'])
     def test_weekend_and_holiday(self):
         data=self.make_data(dt.date(2026,10,16))
         self.assertEqual(validate(data,dt.datetime(2026,10,19,10,26,tzinfo=dt.timezone.utc))['status'],'OK')

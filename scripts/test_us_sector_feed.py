@@ -36,4 +36,13 @@ class FeedTests(unittest.TestCase):
         rows=[{'date':'2026-09-'+str(i).zfill(2),'close':100+i} for i in range(1,22)]
         data=build(lambda _:{'rows':rows,'dropped':['2026-09-22']})
         self.assertEqual(data['status']['SPY']['dropped_bars'],['2026-09-22'])
+    def test_unsettled_session_is_not_published(self):
+        # 2026-12-09 17:22 UTC = 紐約 12:22：當天日線還在變，不能當收盤
+        import datetime as dt
+        rows=[{'date':'2026-11-'+str(i).zfill(2),'close':100+i} for i in range(1,31)]+[{'date':'2026-12-09','close':723.52}]
+        mid=build(lambda _:rows,now=dt.datetime(2026,12,9,17,22,tzinfo=dt.timezone.utc))
+        self.assertEqual(mid['status']['SPY']['observed_at'],'2026-11-30')
+        self.assertNotIn('2026-12-09',[r['date'] for r in mid['histories']['SPY']])
+        after=build(lambda _:rows,now=dt.datetime(2026,12,9,21,15,tzinfo=dt.timezone.utc))
+        self.assertEqual(after['status']['SPY']['observed_at'],'2026-12-09')
 if __name__=='__main__':unittest.main()

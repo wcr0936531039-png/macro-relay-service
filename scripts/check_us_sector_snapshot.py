@@ -3,7 +3,7 @@ import json
 import math
 import pathlib
 import sys
-from us_market_calendar import expected_latest_session
+from us_market_calendar import expected_latest_session, session_settled_utc
 TICKERS={'SPY','XLK','XLC','XLY','XLP','XLF','XLI','XLV','XLE','XLB','XLU','XLRE'}
 def validate(data, now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
@@ -51,6 +51,12 @@ def validate(data, now=None):
             expected=expected_latest_session(now,grace_hours=0)   # the publisher runs after the close: no grace
             if dt.date.fromisoformat(observed)<expected:issues.append('LATEST_SESSION_MISSING:expected '+expected.isoformat())
         except ValueError as exc:issues.append(str(exc) if str(exc) in ('CALENDAR_NOT_COVERED','NO_SESSION_FOUND') else 'INVALID_DATE')
+        try:
+            # 抓取時那一天還沒收盤：最後一列是盤中價，不是收盤價（2026-12-09 17:22 UTC 的實例）。
+            captured=dt.datetime.fromisoformat(data['generated_at']) if isinstance(data.get('generated_at'),str) else now
+            if captured.tzinfo is None:issues.append('INVALID_GENERATED_AT')
+            elif captured<session_settled_utc(dt.date.fromisoformat(observed)):issues.append('UNSETTLED_SESSION')
+        except ValueError:issues.append('INVALID_GENERATED_AT')
     return {'status':'OK' if not issues else 'UNKNOWN','coverage':sum(isinstance(status.get(t),dict) and status[t].get('status')=='ok' for t in TICKERS),'observed_at':observed,'issues':issues}
 if __name__=='__main__':
     payload=json.loads(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
