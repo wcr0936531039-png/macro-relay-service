@@ -1,0 +1,84 @@
+{
+ "schema_version": 1,
+ "generatedAt": "2026-12-12T11:35:27Z",
+ "window": "afternoon-no-statistics",
+ "collector": {
+  "repo": "wcr0936531039-png/macro-relay-service",
+  "commit": "1bba558d886c51a1767024b8a44b1586222a5ecf",
+  "run": "48969239468",
+  "siteCollector": "v258"
+ },
+ "parts": [
+  {
+   "name": "universe.json",
+   "kind": "universe",
+   "sha256": "56464a66c7f23d308250afd98259543e8ee61b4dc75de984b795bbc574633836",
+   "bytes": 586978
+  },
+  {
+   "name": "series.json",
+   "kind": "series",
+   "sha256": "9166899770b7203ce9ddb6cfbda4506fae34c66e176107ca7fcfc09c566ffbe5",
+   "bytes": 19950
+  },
+  {
+   "name": "cpi.json",
+   "kind": "cpi",
+   "sha256": "1d0b78bfb209599d9d4133c7a08b702af669e6527e903ff8f2d927e27b6eaccf",
+   "bytes": 2552
+  },
+  {
+   "name": "sources.json",
+   "kind": "sources",
+   "sha256": "f07f9da827f043a2a535637a222060b7b8b6c3c77b48e43298d1d65b66623016",
+   "bytes": 256748
+  },
+  {
+   "name": "news.json",
+   "kind": "news",
+   "sha256": "b7dc19055544d7110a5281ce68b7e3b1acebb0fa4c0d1665ea1807b45085b25f",
+   "bytes": 2202
+  },
+  {
+   "name": "2026-12-07.json",
+   "kind": "market",
+   "sha256": "fd31d8389bc135a8966c6e4634096efa6fe4b3bfdd359f1702e0b833b9c33c37",
+   "bytes": 530496
+  },
+  {
+   "name": "2026-12-08.json",
+   "kind": "market",
+   "sha256": "3b305a35f54cf95f7bad3ca1c97d2fdbd0c8e5410fe765c4854853fd0f3b9d57",
+   "bytes": 528888
+  },
+  {
+   "name": "2026-12-09.json",
+   "kind": "market",
+   "sha256": "e59dc8b69bd9de94fa9130907e1fd7cdee55766b3d3b87cc922eae56872b168c",
+   "bytes": 529598
+  },
+  {
+   "name": "2026-12-10.json",
+   "kind": "market",
+   "sha256": "87f2ce225d16fc9f2e844278fdef98385ccf6dd4186a7fa0866df61f12fd367a",
+   "bytes": 528911
+  },
+  {
+   "name": "2026-12-11.json",
+   "kind": "market",
+   "sha256": "3f4a3e75c81c083fa23a6cbe210a58951d83ebed17406e1a118fcf7459fb2d86",
+   "bytes": 530822
+  }
+ ],
+ "errors": [
+  {
+   "source": "TWSE-statistics",
+   "error": "skipped: --skip-statistics"
+  },
+  {
+   "source": "BLS-core-CPI",
+   "error": "BLS Current: HTTP Error 403: Forbidden; official API fallback used"
+  }
+ ],
+ "carryNote": "上一份套件沒有信用統計"
+}
