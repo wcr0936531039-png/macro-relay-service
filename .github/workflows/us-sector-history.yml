@@ -8,6 +8,11 @@ on:
       - '.github/workflows/us-sector-history.yml'
       - 'scripts/check_us_sector_public_feed.mjs'
   workflow_dispatch:
+  # 第二層備援（擁有者 2026-12-15 21:46「好」）：GitHub 從 12/13 02:24 UTC 起整個跳過本流程的排程（其他流程照跑），
+  # 12/14 收盤一直沒進中繼。官方資料收集每天跑 8～10 次，每次跑完順便叫醒本流程；資料沒變就不發布（UNCHANGED）。
+  workflow_run:
+    workflows: ['Official data collector (site import bundle)']
+    types: [completed]
   schedule:
     - cron: '35 23 * * 1-5'
     # Retry after a late-finalized Yahoo bar; publishes only when rows actually change.

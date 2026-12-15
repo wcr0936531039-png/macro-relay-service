@@ -125,16 +125,19 @@ class CreditCaptureWindowTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def test_only_captures_from_2230_to_2359_taipei_are_published(self):
+    def test_only_captures_from_session_2230_to_next_0830_taipei_are_published(self):
+        # 擁有者 2026-12-15 21:46「好」：隔天 08:30 前補抓的前一交易日也發布（擷取時間仍晚於該交易日 22:30）。
         for captured, ok in [("2026-11-05T14:30:00+00:00", True), ("2026-11-05T15:59:59Z", True), ("2026-11-05T14:29:59+00:00", False),
-                             ("2026-11-05T21:26:51.318980+00:00", False), ("2026-11-06T01:50:50.160775+00:00", False), ("2026-11-05T16:00:05+00:00", False), ("2026-11-05T22:40:00", False)]:
+                             ("2026-11-05T21:26:51.318980+00:00", True), ("2026-11-06T00:29:59+00:00", True), ("2026-11-06T00:30:00+00:00", False),
+                             ("2026-11-06T01:50:50.160775+00:00", False), ("2026-11-05T16:00:05+00:00", True), ("2026-11-05T22:40:00", False),
+                             ("2026-11-04T15:00:00+00:00", False)]:
             write(self.src, "statistics.json", statistics(captured))
-            manifest = pub.build(self.src, self.out, "x", 5, now=self.MORNING)
+            manifest = pub.build(self.src, self.out, "x", 5, now=dt.datetime(2026, 11, 6, 0, 40, tzinfo=dt.timezone.utc))
             names = [p["name"] for p in manifest["parts"]]
             self.assertEqual("statistics.json" in names, ok, captured)
             if not ok:
                 reason = {e["source"]: e["error"] for e in manifest["errors"]}["statistics.json"]
-                self.assertRegex(reason, "早於 22:30|擷取時間", captured)
+                self.assertRegex(reason, "早於該交易日|晚於該交易日|擷取時間", captured)
 
     def test_previous_night_capture_is_carried_byte_for_byte(self):
         write(self.src, "macro-collection-status.json", {"errors": [{"source": "TWSE-statistics", "error": "skipped: --skip-statistics"}]})
@@ -154,12 +157,12 @@ class CreditCaptureWindowTests(unittest.TestCase):
         self.assertEqual(json.loads((self.out / "statistics.json").read_text())["marketStatistics"]["date"], "2026-11-06")
         self.assertNotIn("carried", manifest)
 
-    def test_morning_capture_or_old_capture_is_not_carried(self):
-        cases = [("2026-11-05T21:26:51+00:00", self.MORNING, "早於 22:30"),
-                 ("2026-11-04T14:41:00+00:00", self.MORNING, "超過 30 小時"),
-                 ("2026-11-05T14:41:00+00:00", dt.datetime(2026, 11, 5, 14, 0, tzinfo=dt.timezone.utc), "晚於現在")]
-        for captured, now, note in cases:
-            self.prev.write_text(json.dumps(statistics(captured)), encoding="utf-8")
+    def test_early_capture_or_old_capture_is_not_carried(self):
+        cases = [("2026-11-05T13:26:51+00:00", self.MORNING, "早於該交易日", "2026-11-05"),
+                 ("2026-11-04T14:41:00+00:00", self.MORNING, "超過 30 小時", "2026-11-04"),
+                 ("2026-11-05T14:41:00+00:00", dt.datetime(2026, 11, 5, 14, 0, tzinfo=dt.timezone.utc), "晚於現在", "2026-11-05")]
+        for captured, now, note, date in cases:
+            self.prev.write_text(json.dumps(statistics(captured, date)), encoding="utf-8")
             manifest = pub.build(self.src, self.out, "morning-no-statistics", 5, now=now, previous_statistics=self.prev)
             self.assertNotIn("statistics.json", [p["name"] for p in manifest["parts"]], captured)
             self.assertFalse((self.out / "statistics.json").exists())
@@ -169,11 +172,17 @@ class CreditCaptureWindowTests(unittest.TestCase):
         manifest = pub.build(self.src, self.out, "morning-no-statistics", 5, now=self.MORNING, previous_statistics=self.prev)
         self.assertEqual(manifest["carryNote"], "上一份套件沒有信用統計")
 
-    def test_runner_collects_credit_statistics_only_from_2230(self):
+    def test_runner_collects_from_2230_or_catches_up_before_0830(self):
         text = (Path(__file__).resolve().parents[1] / "scripts" / "run_official_collector.sh").read_text(encoding="utf-8")
         self.assertIn('[ "$stats" = auto ] && [ "$hm" -lt 2230 ]', text)
-        self.assertIn('git show FETCH_HEAD:statistics.json > "$previous"', text)
+        self.assertIn('[ "$hm" -lt 830 ] && ! carry_ok', text)
+        self.assertLess(text.index('git show FETCH_HEAD:statistics.json > "$previous"'), text.index("carry_ok() {"))
         self.assertIn('--previous-statistics "$previous"', text)
+
+    def test_morning_catch_up_capture_is_carried(self):
+        self.prev.write_text(json.dumps(statistics("2026-11-05T21:26:51+00:00")), encoding="utf-8")
+        manifest = pub.build(self.src, self.out, "morning-no-statistics", 5, now=self.MORNING + dt.timedelta(hours=1), previous_statistics=self.prev)
+        self.assertIn("statistics.json", [p["name"] for p in manifest["parts"]])
 
 
 class EveningScheduleTests(unittest.TestCase):
@@ -181,7 +190,8 @@ class EveningScheduleTests(unittest.TestCase):
 
     def test_evening_runs_are_scheduled_on_weekdays(self):
         text = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "official_collector.yml").read_text(encoding="utf-8")
-        for cron in ("'50 6 * * 1-5'", "'50 8 * * 1-5'", "'50 10 * * 1-5'", "'20 8 * * 1-5'", "'55 21 * * *'", "'40 14 * * 1-5'"):
+        for cron in ("'50 6 * * 1-5'", "'50 8 * * 1-5'", "'50 10 * * 1-5'", "'20 8 * * 1-5'", "'55 21 * * *'", "'40 14 * * 1-5'",
+                     "'20 17 * * 1-5'", "'40 19 * * 1-5'"):
             self.assertIn("- cron: " + cron, text)
         self.assertIn("cancel-in-progress: false", text)
 

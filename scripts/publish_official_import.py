@@ -36,6 +36,7 @@ MAX_PART_BYTES = 3_900_000
 TPE = dt.timezone(dt.timedelta(hours=8))
 CREDIT_CAPTURE_FROM = (22, 30)  # 網站 taiwanCreditCaptureAllowed：台北時間 22:30 起才抓信用統計
 CARRY_MAX_HOURS = 30
+CREDIT_LATEST_HOURS = 10  # 交易日 22:30 起 10 小時內（到隔天 08:30）擷取的才發布，和 run_official_collector.sh 的補抓時段一致
 STATUS_FILES = [
     "collection-status.json",
     "macro-collection-status.json",
@@ -56,12 +57,21 @@ def credit_captured_at(data):
 
 
 def credit_capture_problem(data):
+    """擷取時間要晚於「該交易日」台北 22:30（網站規則：22:30 前不重抓）。
+    擁有者 2026-12-15 21:46「好」：隔天 08:30 前補抓的前一交易日也算（擷取時間仍晚於該交易日 22:30）。"""
     captured = credit_captured_at(data)
     if not captured:
         return "信用統計沒有可辨識的擷取時間（需含時區）"
     local = captured.astimezone(TPE)
-    if (local.hour, local.minute) < CREDIT_CAPTURE_FROM:
-        return f"信用統計擷取於台北 {local:%m/%d %H:%M}，早於 22:30（網站規則：22:30 前不重抓信用統計，保留原觀測日及原核對時間）"
+    try:
+        session = dt.date.fromisoformat(str(data["marketStatistics"]["date"]))
+    except (KeyError, TypeError, ValueError):
+        return "信用統計沒有可辨識的交易日"
+    start = dt.datetime.combine(session, dt.time(*CREDIT_CAPTURE_FROM), TPE)
+    if local < start:
+        return f"信用統計擷取於台北 {local:%m/%d %H:%M}，早於該交易日 {session:%m/%d} 22:30（網站規則：22:30 前不重抓信用統計，保留原觀測日及原核對時間）"
+    if local >= start + dt.timedelta(hours=CREDIT_LATEST_HOURS):
+        return f"信用統計擷取於台北 {local:%m/%d %H:%M}，晚於該交易日 {session:%m/%d} 22:30 後 {CREDIT_LATEST_HOURS} 小時（下一個交易日已經有新資料）"
     return None
 
 

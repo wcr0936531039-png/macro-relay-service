@@ -8,7 +8,7 @@ on:
         description: 'Trading sessions to (re)collect'
         default: '5'
       statistics:
-        description: 'Credit statistics: auto (collect only 22:30-23:59 Taipei, else carry the last night capture), on, off'
+        description: 'Credit statistics: auto (collect 22:30-23:59 Taipei; 00:00-08:29 only if nothing to carry; else carry the last night capture), on, off'
         default: 'auto'
       publish:
         description: 'Push the bundle to the official-import branch (false = dry run)'
@@ -27,6 +27,10 @@ on:
     - cron: '40 14 * * 1-5'
     - cron: '10 15 * * 1-5'
     - cron: '35 15 * * 1-5'
+    # 台北 01:20、03:40（週二至週六；擁有者 2026-12-15 21:46「好」）：上面三次常延後到 23:59 以後（12/08～12/15 信用統計停在 12/03），
+    # 08:30 前如果上一份套件沒有可沿用的信用統計，就補抓前一個交易日（見 run_official_collector.sh）。
+    - cron: '20 17 * * 1-5'
+    - cron: '40 19 * * 1-5'
 permissions:
   contents: write
 concurrency:
