@@ -13,6 +13,7 @@ on:
       - 'scripts/us_sector_feed.py'
       - 'scripts/check_us_sector_snapshot.py'
       - 'scripts/us_sector_publish_guard.py'
+      - 'scripts/us_sector_retain_guard.py'
       - 'scripts/test_us_sector*.py'
       - '.github/workflows/us-sector-*.yml'
   pull_request:
@@ -23,6 +24,7 @@ on:
       - 'scripts/us_sector_feed.py'
       - 'scripts/check_us_sector_snapshot.py'
       - 'scripts/us_sector_publish_guard.py'
+      - 'scripts/us_sector_retain_guard.py'
       - 'scripts/test_us_sector*.py'
       - '.github/workflows/us-sector-*.yml'
 permissions:
