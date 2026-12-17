@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:36:40.675022+00:00",
+  "generated_at": "2026-12-17T02:49:58.932665+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1939,15 +1939,10 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-16T17:36:40.675022+00:00"
+      "fetched_at": "2026-12-17T02:49:58.932665+00:00"
     },
     "SP500": {
       "history": [
-        {
-          "date": "2026-07-27",
-          "value": 7413.18,
-          "available_at": "2026-07-27T20:15:00+00:00"
-        },
         {
           "date": "2026-07-28",
           "value": 7428.78,
@@ -2442,14 +2437,19 @@
           "date": "2026-12-15",
           "value": 6893.46,
           "available_at": "2026-12-15T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 6974.08,
+          "available_at": "2026-12-16T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-09",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-10",
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-16T17:36:40.675022+00:00"
+      "fetched_at": "2026-12-17T02:49:58.932665+00:00"
     },
     "NASDAQCOM": {
       "history": [
@@ -2954,20 +2954,15 @@
           "available_at": "2026-12-15T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-09",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-10",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-16T17:36:40.675022+00:00"
+      "fetched_at": "2026-12-17T02:49:58.932665+00:00"
     },
     "SOX": {
       "history": [
-        {
-          "date": "2026-07-27",
-          "value": 11554.8798828125,
-          "available_at": "2026-07-27T20:15:00+00:00"
-        },
         {
           "date": "2026-07-28",
           "value": 11035.6796875,
@@ -3462,6 +3457,11 @@
           "date": "2026-12-15",
           "value": 8840.1904296875,
           "available_at": "2026-12-15T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 9369.9296875,
+          "available_at": "2026-12-16T21:15:00+00:00"
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=6mo&interval=1d",
@@ -3472,7 +3472,7 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-16T17:36:40.675022+00:00"
+      "fetched_at": "2026-12-17T02:49:58.932665+00:00"
     }
   },
   "errors": [],
