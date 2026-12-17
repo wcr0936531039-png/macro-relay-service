@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:20:12.505186+00:00",
+  "generated_at": "2026-12-17T23:04:26.593216+00:00",
   "source": "Yahoo Finance chart API (unofficial)",
   "histories": {
     "SPY": [
@@ -258,7 +258,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 719.049988
+        "close": 719.140015
       }
     ],
     "XLK": [
