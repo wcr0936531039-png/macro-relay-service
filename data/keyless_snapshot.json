@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:23:26.250457+00:00",
+  "generated_at": "2026-12-19T10:29:46.867555+00:00",
   "series": {
     "SOFR": {
       "history": [
@@ -90,7 +90,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T06:12:09.768365+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API SOFR: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "RRPONTSYD": {
       "history": [
@@ -180,7 +180,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T06:12:09.768365+00:00",
       "max_age_days": 8,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API RRPONTSYD: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "RPONTSYD": {
       "history": [
@@ -267,9 +267,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜RPONTSYD",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 8
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 8,
+      "error": "FRED API RPONTSYD: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "UNRATE": {
       "history": [
@@ -359,7 +360,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 85,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API UNRATE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "SAHMREALTIME": {
       "history": [
@@ -444,11 +445,12 @@
           "value": -0.03
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME&cosd=2025-03-09",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME&cosd=2025-03-08",
       "provider": "FRED 官方公開 CSV｜SAHMREALTIME",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 85
+      "status": "stale",
+      "fetched_at": "2026-12-18T22:11:30.950641+00:00",
+      "max_age_days": 85,
+      "error": "FRED API SAHMREALTIME: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "T10Y2Y": {
       "history": [
@@ -538,7 +540,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API T10Y2Y: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DFII10": {
       "history": [
@@ -625,9 +627,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜DFII10",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 7,
+      "error": "FRED API DFII10: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "T5YIE": {
       "history": [
@@ -715,9 +718,9 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜T5YIE",
       "status": "stale",
-      "fetched_at": "2026-12-19T05:27:44.448857+00:00",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API T5YIE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "RSAFS": {
       "history": [
@@ -804,9 +807,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜RSAFS",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 85
+      "status": "stale",
+      "fetched_at": "2026-12-19T05:27:44.448857+00:00",
+      "max_age_days": 85,
+      "error": "FRED API RSAFS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "PAYEMS": {
       "history": [
@@ -896,7 +900,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T06:12:09.768365+00:00",
       "max_age_days": 85,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API PAYEMS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "TPEX_BREADTH": {
       "value": 48.4394506866417,
@@ -914,7 +918,7 @@
           "value": 48.4394506866417
         }
       ],
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TW_NDC_SIGNAL": {
@@ -932,7 +936,7 @@
       "source": "https://data.gov.tw/dataset/6099",
       "method": "國發會原始月資料 ZIP，欄位「景氣對策信號綜合分數」及燈號；檔案 景氣指標與燈號.csv",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 120
     },
     "SP500": {
@@ -1023,7 +1027,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API SP500: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DJIA": {
       "history": [
@@ -1113,7 +1117,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API DJIA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "NASDAQCOM": {
       "history": [
@@ -1203,7 +1207,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API NASDAQCOM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DCOILWTICO": {
       "history": [
@@ -1293,7 +1297,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API DCOILWTICO: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DCOILBRENTEU": {
       "history": [
@@ -1380,9 +1384,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜DCOILBRENTEU",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T06:12:09.768365+00:00",
+      "max_age_days": 7,
+      "error": "FRED API DCOILBRENTEU: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DHHNGSP": {
       "history": [
@@ -1469,9 +1474,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜DHHNGSP",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 7,
+      "error": "FRED API DHHNGSP: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "T10YIE": {
       "history": [
@@ -1558,9 +1564,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜T10YIE",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T05:27:44.448857+00:00",
+      "max_age_days": 7,
+      "error": "FRED API T10YIE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "CPILFESL": {
       "history": [
@@ -1645,11 +1652,12 @@
           "value": 340.732
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2025-03-09",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2025-03-08",
       "provider": "FRED 官方公開 CSV｜CPILFESL",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 95
+      "status": "stale",
+      "fetched_at": "2026-12-18T19:18:53.375925+00:00",
+      "max_age_days": 95,
+      "error": "FRED API CPILFESL: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "PCEPILFE": {
       "history": [
@@ -1736,9 +1744,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜PCEPILFE",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 95
+      "status": "stale",
+      "fetched_at": "2026-12-19T05:27:44.448857+00:00",
+      "max_age_days": 95,
+      "error": "FRED API PCEPILFE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "BAMLH0A0HYM2": {
       "history": [
@@ -1825,9 +1834,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜BAMLH0A0HYM2",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 7,
+      "error": "FRED API BAMLH0A0HYM2: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "BAMLC0A0CM": {
       "history": [
@@ -1917,7 +1927,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API BAMLC0A0CM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "IORB": {
       "history": [
@@ -2007,7 +2017,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API IORB: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "STLFSI4": {
       "history": [
@@ -2094,9 +2104,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜STLFSI4",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 14
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 14,
+      "error": "FRED API STLFSI4: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "ICSA": {
       "history": [
@@ -2183,9 +2194,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜ICSA",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 14
+      "status": "stale",
+      "fetched_at": "2026-12-19T06:12:09.768365+00:00",
+      "max_age_days": 14,
+      "error": "FRED API ICSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "CCSA": {
       "history": [
@@ -2275,7 +2287,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 21,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API CCSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "IC4WSA": {
       "history": [
@@ -2365,7 +2377,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 14,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API IC4WSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "INDPRO": {
       "history": [
@@ -2455,7 +2467,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T22:11:30.950641+00:00",
       "max_age_days": 95,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API INDPRO: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "RRSFS": {
       "history": [
@@ -2542,9 +2554,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRSFS&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜RRSFS",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 95
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 95,
+      "error": "FRED API RRSFS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DTB3": {
       "history": [
@@ -2634,7 +2647,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API DTB3: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DGS10": {
       "history": [
@@ -2721,12 +2734,17 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜DGS10",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-19T06:12:09.768365+00:00",
+      "max_age_days": 7,
+      "error": "FRED API DGS10: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "DGS30": {
       "history": [
+        {
+          "date": "2026-11-18",
+          "value": 5.41
+        },
         {
           "date": "2026-11-19",
           "value": 5.4
@@ -2802,17 +2820,14 @@
         {
           "date": "2026-12-16",
           "value": 5.3
-        },
-        {
-          "date": "2026-12-17",
-          "value": 5.38
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2025-03-09",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2025-03-08",
       "provider": "FRED 官方公開 CSV｜DGS30",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 7
+      "status": "stale",
+      "fetched_at": "2026-12-18T19:18:53.375925+00:00",
+      "max_age_days": 7,
+      "error": "FRED API DGS30: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "T10Y3M": {
       "history": [
@@ -2902,7 +2917,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T22:11:30.950641+00:00",
       "max_age_days": 7,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API T10Y3M: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "VIXCLS": {
       "history": [
@@ -2991,7 +3006,7 @@
       "provider": "Cboe 官方 VIX 每日收盤｜VIX_History.csv",
       "method": "Cboe 官方每日收盤；2026-12-18 開 21.19、高 21.19、低 17.15、收 17.39。FRED VIXCLS 為同一指數轉載、晚約一天，作備援。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 7
     },
     "DEXJPUS": {
@@ -3084,7 +3099,7 @@
       "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.JPY.EUR.SP00.A?lastNObservations=25&format=csvdata | https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=25&format=csvdata",
       "method": "ECB 同日 JPY/EUR ÷ USD/EUR；這是官方參考匯率交叉換算，不是即時外匯成交價。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 7
     },
     "WALCL": {
@@ -3175,7 +3190,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T06:12:09.768365+00:00",
       "max_age_days": 14,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API WALCL: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "WCESTUS1": {
       "history": [
@@ -3271,7 +3286,7 @@
       "release_date": "2026-12-16",
       "next_release_date": "2026-12-23",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 14
     },
     "NOCDFSA066MSFRBPHI": {
@@ -3362,7 +3377,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 45,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API NOCDFSA066MSFRBPHI: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "TWSE_TAIEX": {
       "history": [
@@ -3430,7 +3445,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=open_data",
       "method": "TWSE 官方每日市場統計原始 CSV；直接讀取「發行量加權股價指數」欄位，成交金額以新臺幣元換算億元。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_TOTAL_TRADE_VALUE": {
@@ -3499,7 +3514,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=open_data",
       "method": "TWSE 官方每日市場統計原始 CSV；直接讀取「成交金額」欄位，成交金額以新臺幣元換算億元。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_MARGIN_BALANCE_NTD": {
@@ -3516,7 +3531,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261218&response=html",
       "method": "融資金額(仟元) 欄位；億元；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "DRTSCILM": {
@@ -3559,7 +3574,7 @@
       "status": "stale",
       "fetched_at": "2026-12-18T19:18:53.375925+00:00",
       "max_age_days": 120,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API DRTSCILM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "TWSE_MARGIN_CHANGE_NTD": {
       "history": [
@@ -3575,7 +3590,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261218&response=html",
       "method": "融資金額(仟元) 欄位；億元；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_MARGIN_BALANCE_UNITS": {
@@ -3592,7 +3607,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261218&response=html",
       "method": "融資(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_SHORT_BALANCE": {
@@ -3609,7 +3624,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261218&response=html",
       "method": "融券(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_SHORT_CHANGE": {
@@ -3626,7 +3641,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261218&response=html",
       "method": "融券(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_BREADTH": {
@@ -3647,7 +3662,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=open_data",
       "method": "上市證券上漲占比 = 上漲 787 ÷（上漲 787 + 下跌 496）× 100%；平盤 122 家不放入分母。交易日與同日官方 FMTQIK 核對。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "DTWEXBGS": {
@@ -3738,7 +3753,7 @@
       "status": "stale",
       "fetched_at": "2026-12-19T06:12:09.768365+00:00",
       "max_age_days": 10,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API DTWEXBGS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "XAU": {
       "history": [
@@ -3752,9 +3767,9 @@
       "unit": "美元/金衡盎司",
       "provider": "Gold API｜XAU/USD 現貨參考價（第三方；非官方定盤價）",
       "source": "https://api.gold-api.com/price/XAU",
-      "method": "來源回傳 XAU/USD 報價 3657.75，更新時間 2026-12-19T10:29:11+00:00；不是 LBMA 定盤價或即時交易所成交價。",
+      "method": "來源回傳 XAU/USD 報價 3657.75，更新時間 2026-12-19T10:38:11+00:00；不是 LBMA 定盤價或即時交易所成交價。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 3
     },
     "TWSE_ELECTRONIC": {
@@ -3771,7 +3786,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-18，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_SEMICONDUCTOR": {
@@ -3788,7 +3803,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-18，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_FINANCIAL": {
@@ -3805,7 +3820,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-18，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_SHIPPING": {
@@ -3822,7 +3837,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-18，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_STEEL": {
@@ -3839,7 +3854,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-18，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "TWSE_DAYTRADE": {
@@ -3857,7 +3872,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/TWTB4U?response=json&date=20261218&selectType=All",
       "method": "TWTB4U 官方當沖成交量占市場比重 31.03%；當沖成交股數 4006236000；觀測日 2026-12-18。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "NYFED_REPO": {
@@ -3882,7 +3897,7 @@
       "source": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/8.json",
       "method": "同一操作日已公布 Repo 操作 accepted amount 合計 ÷ 1,000,000,000；觀測日 2026-12-18；與單一 RPONTSYD 序列口徑分開。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "NYFED_SRP": {
@@ -3911,7 +3926,7 @@
       "source": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/8.json",
       "method": "僅合計 operationMethod=Full Allotment、term=Overnight 且已公布 Results 的操作；原始 accepted 美元 ÷ 1,000,000,000；觀測日 2026-12-18。零承作仍保留為有效 0；不含一般 Repo／Reverse Repo。",
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 5
     },
     "ICE_DXY": {
@@ -3930,7 +3945,7 @@
       "status": "stale",
       "fetched_at": "2026-12-07T08:34:43.476481+00:00",
       "max_age_days": 3,
-      "error": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1797676174_AeR99zkd0fd0APHyaZOspOhcijmu7gfV9fYOaZVylQEn_zGGxg&sg_fe=finance&ei=jlwma8GYNpiQz9MPo_ikOA; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
+      "error": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1797676707_AeR99zlyDP7-eNf4yvB1vTinRgq5M4hUkVfAn_dOWeUiPyg9dA&sg_fe=finance&ei=o14ma8_cAoekj8oPkraF0AQ; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
     },
     "TW_M1B_M2": {
       "history": [
@@ -4037,7 +4052,7 @@
       "m1b_yoy": 7.08,
       "m2_yoy": 7.11,
       "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
+      "fetched_at": "2026-12-19T10:29:46.867555+00:00",
       "max_age_days": 95
     },
     "DTWEXAFEGS": {
@@ -4205,9 +4220,10 @@
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXAFEGS&cosd=2025-03-09",
       "provider": "FRED 官方公開 CSV｜DTWEXAFEGS",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:23:26.250457+00:00",
-      "max_age_days": 12
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:28.367921+00:00",
+      "max_age_days": 12,
+      "error": "FRED API DTWEXAFEGS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     "U6RATE": {
       "history": [
@@ -4297,109 +4313,173 @@
       "status": "stale",
       "fetched_at": "2026-12-19T05:27:44.448857+00:00",
       "max_age_days": 85,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API U6RATE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     }
   },
   "blocked_at": {
     "id": "SOFR",
-    "reason": "HTTP Error 403: Forbidden"
+    "reason": "FRED API SOFR: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
   },
   "failures": [
     {
       "id": "SOFR",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API SOFR: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "RRPONTSYD",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API RRPONTSYD: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "RPONTSYD",
+      "reason": "FRED API RPONTSYD: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "UNRATE",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API UNRATE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "SAHMREALTIME",
+      "reason": "FRED API SAHMREALTIME: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "T10Y2Y",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API T10Y2Y: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DFII10",
+      "reason": "FRED API DFII10: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "T5YIE",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API T5YIE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "RSAFS",
+      "reason": "FRED API RSAFS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "PAYEMS",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API PAYEMS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "SP500",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API SP500: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "DJIA",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API DJIA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "NASDAQCOM",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API NASDAQCOM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "DCOILWTICO",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API DCOILWTICO: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DCOILBRENTEU",
+      "reason": "FRED API DCOILBRENTEU: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DHHNGSP",
+      "reason": "FRED API DHHNGSP: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "T10YIE",
+      "reason": "FRED API T10YIE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "CPILFESL",
+      "reason": "FRED API CPILFESL: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "PCEPILFE",
+      "reason": "FRED API PCEPILFE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "BAMLH0A0HYM2",
+      "reason": "FRED API BAMLH0A0HYM2: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "BAMLC0A0CM",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API BAMLC0A0CM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "IORB",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API IORB: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "STLFSI4",
+      "reason": "FRED API STLFSI4: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "ICSA",
+      "reason": "FRED API ICSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "CCSA",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API CCSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "IC4WSA",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API IC4WSA: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "INDPRO",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API INDPRO: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "RRSFS",
+      "reason": "FRED API RRSFS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "DTB3",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API DTB3: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DGS10",
+      "reason": "FRED API DGS10: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DGS30",
+      "reason": "FRED API DGS30: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "T10Y3M",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API T10Y3M: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "WALCL",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API WALCL: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "NOCDFSA066MSFRBPHI",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API NOCDFSA066MSFRBPHI: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "DRTSCILM",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API DRTSCILM: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "DTWEXBGS",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API DTWEXBGS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
+    },
+    {
+      "id": "DTWEXAFEGS",
+      "reason": "FRED API DTWEXAFEGS: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "U6RATE",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "FRED API U6RATE: HTTP Error 400: Bad Request {\"error_code\":400,\"error_message\":\"Bad Request.  The value for variable api_key is not regis"
     },
     {
       "id": "ICE_DXY",
-      "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1797676174_AeR99zkd0fd0APHyaZOspOhcijmu7gfV9fYOaZVylQEn_zGGxg&sg_fe=finance&ei=jlwma8GYNpiQz9MPo_ikOA; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
+      "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1797676707_AeR99zlyDP7-eNf4yvB1vTinRgq5M4hUkVfAn_dOWeUiPyg9dA&sg_fe=finance&ei=o14ma8_cAoekj8oPkraF0AQ; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
     }
   ],
   "coverage": {
-    "usable": 39,
+    "usable": 23,
     "expected": 62
   }
 }
