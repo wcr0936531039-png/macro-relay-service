@@ -45,7 +45,7 @@ class CboeVixTests(unittest.TestCase):
         entry = keyless.cboe_vix_history(FIXTURE)
         self.assertEqual(entry["history"][-1], {"date": "2026-11-05", "value": 28.18})
         self.assertEqual(entry["history"][-2], {"date": "2026-11-04", "value": 16.61}, "same closes FRED republishes")
-        self.assertEqual(len(entry["history"]), 20)
+        self.assertEqual(len(entry["history"]), 25)
         self.assertEqual(entry["source"], keyless.CBOE_VIX_URL)
         self.assertIn("高 28.36", entry["method"])
 
