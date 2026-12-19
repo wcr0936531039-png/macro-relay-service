@@ -123,7 +123,7 @@ def cboe_vix_history(body=None):
             o,h,l,c=(float(row[k]) for k in ('OPEN','HIGH','LOW','CLOSE'))
         except (ValueError,TypeError,AttributeError):continue
         if all(math.isfinite(x) for x in (o,h,l,c)) and 0<l<=c<=h<200:rows[day]={'date':day,'value':c,'open':o,'high':h,'low':l}
-    history=sorted(rows.values(),key=lambda p:p['date'])[-20:]
+    history=sorted(rows.values(),key=lambda p:p['date'])[-25:]
     if len(history)<5:raise ValueError('Cboe VIX history insufficient')
     last=history[-1]
     return {'history':[{'date':p['date'],'value':p['value']} for p in history],'source':CBOE_VIX_URL,'provider':'Cboe 官方 VIX 每日收盤｜VIX_History.csv',
