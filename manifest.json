@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "generatedAt": "2026-12-19T10:41:28Z",
+ "window": "afternoon-no-statistics",
+ "collector": {
+  "repo": "wcr0936531039-png/macro-relay-service",
+  "commit": "9640e335c87991055109e651ff46012b0a0491b5",
+  "run": "50477167169",
+  "siteCollector": "v258"
+ },
+ "parts": [
+  {
+   "name": "universe.json",
+   "kind": "universe",
+   "sha256": "25cba7130f3debc172a415d06255e8405bc9b6637540caf753e4e4b8d996a220",
+   "bytes": 589041
+  },
+  {
+   "name": "series.json",
+   "kind": "series",
+   "sha256": "a30e1c957cbce0b42cfc3db39553b88ba2e2b366b8d508ad3d67597ae1d38576",
+   "bytes": 19946
+  },
+  {
+   "name": "cpi.json",
+   "kind": "cpi",
+   "sha256": "3967c64545579aab5a7d7f440e8dbde161d550c8aa55f338d2954d1af3e1a505",
+   "bytes": 2552
+  },
+  {
+   "name": "sources.json",
+   "kind": "sources",
+   "sha256": "1a572d9dc34ba9ef1adf832fca14d99c8d9a9969c70f1abe8306715810ac26e0",
+   "bytes": 455188
+  },
+  {
+   "name": "news.json",
+   "kind": "news",
+   "sha256": "f6d840638f88ac8a32b19a14427afd0b4e902a9cc9f2938140db537955519b9f",
+   "bytes": 2174
+  },
+  {
+   "name": "2026-12-10.json",
+   "kind": "market",
+   "sha256": "ac5138b5cad3e335b4211afccda2f3dad077e6cd44e45cc50d4bab5c354f436c",
+   "bytes": 530594
+  },
+  {
+   "name": "2026-12-11.json",
+   "kind": "market",
+   "sha256": "c70b073eadc7fa98363e5aab3460e661f56f25ae2c09990b0e0cd237cbcf7f2f",
+   "bytes": 532505
+  },
+  {
+   "name": "2026-12-15.json",
+   "kind": "market",
+   "sha256": "9a4eac6a577fa0e26d1200468781028324340b27e568caf510eacb8fb5e3470d",
+   "bytes": 531807
+  },
+  {
+   "name": "2026-12-17.json",
+   "kind": "market",
+   "sha256": "b0271d8b549861af2c13aa877607c03ac9d851dd2c4871b1f5bba8df5cc3e7f6",
+   "bytes": 530803
+  },
+  {
+   "name": "2026-12-18.json",
+   "kind": "market",
+   "sha256": "97d8459522880b9af4a5d31d16a70e475d587fa1442cce2a8ece11bbc557b9c6",
+   "bytes": 531833
+  },
+  {
+   "name": "statistics.json",
+   "kind": "statistics",
+   "sha256": "a2419fe5ce767f3708992891db79a00b908ce3684cc27b26e6f06059f9516684",
+   "bytes": 11172,
+   "carried": true
+  }
+ ],
+ "errors": [
+  {
+   "source": "2026-12-16",
+   "error": "The read operation timed out"
+  },
+  {
+   "source": "2026-12-14",
+   "error": "The read operation timed out"
+  },
+  {
+   "source": "TWSE-statistics",
+   "error": "skipped: --skip-statistics"
+  },
+  {
+   "source": "BLS-core-CPI",
+   "error": "BLS Current: HTTP Error 403: Forbidden; official API fallback used"
+  }
+ ],
+ "carried": [
+  {
+   "name": "statistics.json",
+   "date": "2026-12-18",
+   "capturedAt": "2026-12-18T15:27:19.381716+00:00"
+  }
+ ]
+}
