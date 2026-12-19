@@ -25,7 +25,7 @@ jobs:
         run: python -m unittest discover -s tests -p test_cross_market.py -v
       - name: Collect independent completed-close histories and funding
         env:
-          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY || secrets.FRED }}
         run: python scripts/sync_cross_market.py
       - uses: actions/upload-artifact@v4
         with:
