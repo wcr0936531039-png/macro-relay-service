@@ -1,3 +1,6 @@
+# 最新：12/19 22:34 晚巡檢（唯讀）未完成｜Gate 未提供/未提供｜資料來源異常：中繼：2026-12-16：The read operation timed out；2026-12-14：The read operation timed out
+runId 未提供｜completedAt 未提供｜查詢 0 次｜relayImport 未提供｜等待 未提供
+異常：history 唯一一次請求未取得 HTTP 回應，status 依唯讀指示未查｜主結論變化：未提供｜中繼 generatedAt 2026-12-19T10:41:28Z、errors 2026-12-16：The read operation timed out；2026-12-14：The read operation timed out｜階段 generatedAt 2026-12-19T10:45:43+00:00、errors 無｜sourceAlerts 未提供（history 未讀回）
 # 最新：12/19 06:27 早巡檢（唯讀）完成｜Gate 未提供/未提供
 runId d820aec0-fdce-4eb0-874e-fce79e656a53（先前巡檢）｜completedAt 2026-12-18T14:58:40.048Z｜查詢 0 次｜relayImport partial（market=error、series=imported、statistics=imported、cpi=imported、sources=imported、news=imported）｜等待 未提供
 異常：未提供；history HTTP 200；status 依唯讀指示未查｜主結論變化：未提供
