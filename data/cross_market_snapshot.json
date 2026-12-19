@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:24:25.801239+00:00",
+  "generated_at": "2026-12-19T01:42:30.940077+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1953,7 +1953,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-18T13:24:25.801239+00:00"
+      "fetched_at": "2026-12-19T01:42:30.940077+00:00"
     },
     "SP500": {
       "history": [
@@ -2462,8 +2462,9 @@
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
-      "status": "ok",
-      "fetched_at": "2026-12-18T13:24:25.801239+00:00"
+      "status": "stale",
+      "fetched_at": "2026-12-18T13:24:25.801239+00:00",
+      "error": "HTTP Error 403: Forbidden"
     },
     "NASDAQCOM": {
       "history": [
@@ -2972,16 +2973,12 @@
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
-      "status": "ok",
-      "fetched_at": "2026-12-18T13:24:25.801239+00:00"
+      "status": "stale",
+      "fetched_at": "2026-12-18T13:24:25.801239+00:00",
+      "error": "HTTP Error 403: Forbidden"
     },
     "SOX": {
       "history": [
-        {
-          "date": "2026-07-29",
-          "value": 10447.490234375,
-          "available_at": "2026-07-29T20:15:00+00:00"
-        },
         {
           "date": "2026-07-30",
           "value": 11302.990234375,
@@ -3476,6 +3473,11 @@
           "date": "2026-12-17",
           "value": 10180.0302734375,
           "available_at": "2026-12-17T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 10194.412109375,
+          "available_at": "2026-12-18T21:15:00+00:00"
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=6mo&interval=1d",
@@ -3486,10 +3488,19 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-18T13:24:25.801239+00:00"
+      "fetched_at": "2026-12-19T01:42:30.940077+00:00"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "id": "SP500",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "NASDAQCOM",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
   "flows": {
     "history": [
       {
@@ -3676,5 +3687,5 @@
     "scope": "TWSE_all_listed_securities",
     "method": "nonDayTradeValueTwd = FMTQIK total value minus (TWTB4U day-trade buy value + sell value)/2; institutions are BFI82U net TWD"
   },
-  "status": "ok"
+  "status": "partial"
 }
