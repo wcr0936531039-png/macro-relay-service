@@ -84,7 +84,7 @@ class DollarIndexRelay(unittest.TestCase):
         self.assertEqual(len(entry["history"]), 40)
         self.assertEqual(entry["history"][-1]["date"], "2026-10-23")
         with _patch.object(keyless, "urlopen", lambda *a, **k: R(body.replace(b"DTWEXAFEGS", b"DTWEXBGS"))):
-            self.assertEqual(len(keyless.fred_csv("DTWEXBGS")["history"]), 20)
+            self.assertEqual(len(keyless.fred_csv("DTWEXBGS")["history"]), 25)
 
 
 class U6RateRelay(unittest.TestCase):

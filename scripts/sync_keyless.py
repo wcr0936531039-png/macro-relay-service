@@ -105,7 +105,8 @@ def fred_csv(sid):
         a,b=history[-2:]
         if legacy.month_number(b['date'])-legacy.month_number(a['date'])!=1:raise ValueError('Nonadjacent monthly observations')
         if sid=='RSAFS' and a['value']<=0:raise ValueError('Invalid retail denominator')
-    return {'history':history[-HISTORY_KEEP.get(sid,20):],'source':url,'provider':f'FRED 官方公開 CSV｜{sid}'}
+    # 2026-12-19：網站「約一個月前」要往回第 20 筆（共 21 筆），原本只留 20 筆，那一欄一直是「—」。改留 25 筆。
+    return {'history':history[-HISTORY_KEEP.get(sid,25):],'source':url,'provider':f'FRED 官方公開 CSV｜{sid}'}
 
 # Cboe 自己的 VIX 每日收盤檔：美股收盤後當天就更新（11/06 實測 17:28 台北已有 11/05 收盤 28.18，FRED 還停在 11/04）。
 # FRED VIXCLS 是同一指數的轉載、晚約一天，只在 Cboe 抓不到或格式不符時當備援。
@@ -296,7 +297,7 @@ def ecb_usd_jpy_cross():
     history=[{'date':date,'value':jpy[date]/usd[date]} for date in dates if usd[date]>0]
     if not history:raise ValueError('ECB USD/EUR denominator is not positive')
     latest=history[-1]
-    return {'history':history[-20:],'date':latest['date'],'value':latest['value'],'unit':'JPY per USD',
+    return {'history':history[-25:],'date':latest['date'],'value':latest['value'],'unit':'JPY per USD',
         'provider':'歐洲中央銀行 ECB｜USD/EUR 與 JPY/EUR 參考匯率同日交叉換算',
         'source':jpy_url+' | '+usd_url,
         'method':'ECB 同日 JPY/EUR ÷ USD/EUR；這是官方參考匯率交叉換算，不是即時外匯成交價。'}
