@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sequential official public-feed ingestion; no provider API keys."""
-import csv, http.client, io, json, math, os, sys, time, zipfile
+import csv, http.client, io, json, math, os, sys, time, urllib.parse, urllib.request, zipfile
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -56,10 +56,37 @@ def fetch_public(url,accept,limit,prefer_default_agent=False):
         return body
     raise error
 
+def fred_api_csv(url):
+    """2026-12-19：FRED 公開 CSV（fredgraph.csv）開始對 GitHub 排程回 403。有 FRED_API_KEY 時改走 FRED 官方 API，
+    轉成同樣格式的 CSV（observation_date,<id>），下游解析與 source 欄位都不變；沒有金鑰就回 None，照舊抓公開 CSV。"""
+    import json, os  # 函式內自帶，測試只截取部分程式碼執行時也能用
+    key = os.environ.get('FRED_API_KEY', '').strip()
+    parts = urllib.parse.urlparse(url)
+    if not key or parts.hostname != 'fred.stlouisfed.org' or parts.path != '/graph/fredgraph.csv':
+        return None
+    q = urllib.parse.parse_qs(parts.query); sid = q['id'][0]
+    params = {'series_id': sid, 'api_key': key, 'file_type': 'json'}
+    if q.get('cosd'): params['observation_start'] = q['cosd'][0]
+    if q.get('coed'): params['observation_end'] = q['coed'][0]
+    api = 'https://api.stlouisfed.org/fred/series/observations?' + urllib.parse.urlencode(params)
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(api, headers={'Accept': 'application/json'}), timeout=30) as r:
+                data = json.loads(r.read().decode('utf-8'))
+            break
+        except Exception as exc:
+            last = exc; time.sleep(2 * (attempt + 1))
+    else:
+        raise ValueError('FRED API ' + sid + ': ' + str(last).replace(key, '***')[:120])
+    return '\n'.join(['observation_date,' + sid] + [o['date'] + ',' + o['value'] for o in data.get('observations', [])]) + '\n'
+
+
 def fred_csv(sid):
     since=(datetime.now(timezone.utc)-timedelta(days=650)).date().isoformat()
     url=f'https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={since}'
-    body=fetch_public(url,'text/csv',2000000,prefer_default_agent=True)
+    via_api=fred_api_csv(url)
+    body=via_api.encode() if via_api is not None else fetch_public(url,'text/csv',2000000,prefer_default_agent=True)
     reader=csv.DictReader(io.StringIO(body.decode('utf-8-sig')))
     if reader.fieldnames not in (['observation_date',sid],['DATE',sid]):raise ValueError('CSV series/header mismatch')
     rows={}

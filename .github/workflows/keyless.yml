@@ -25,6 +25,8 @@ jobs:
       - name: Validate relay logic
         run: python -m unittest discover -s tests -v
       - name: Sequential official no-key verification
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python scripts/sync_keyless.py
       - name: Publish validated observations only
         run: |

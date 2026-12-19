@@ -51,6 +51,8 @@ jobs:
       - name: Validate bundle builder
         run: python -m unittest tests.test_official_import -v
       - name: Collect official data and build bundle
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: scripts/run_official_collector.sh "$RUNNER_TEMP/official" "${{ inputs.sessions || '5' }}" "${{ inputs.statistics || 'auto' }}"
       - name: Publish bundle (force-push, latest only)
         if: ${{ inputs.publish != 'false' }}

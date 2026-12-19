@@ -1,5 +1,5 @@
 """Fetch dated official observations and quotes. Credentials are never needed here."""
-import argparse, concurrent.futures, csv, datetime as dt, io, json, pathlib, re, urllib.parse, urllib.request, html, time, http.client
+import argparse, concurrent.futures, csv, datetime as dt, io, json, os, pathlib, re, urllib.parse, urllib.request, html, time, http.client
 
 p = argparse.ArgumentParser()
 p.add_argument('--output', required=True)
@@ -23,7 +23,33 @@ def broken_transfer(exc):
     # 下載到一半被切斷（2026-11-05 GitHub 早上抓證交所上市公司名單：IncompleteRead，兩次都斷）或連線被重設。
     reason = getattr(exc, 'reason', None)
     return isinstance(exc, (http.client.IncompleteRead, ConnectionResetError)) or isinstance(reason, ConnectionResetError)
+def fred_api_csv(url):
+    """2026-12-19：FRED 公開 CSV（fredgraph.csv）開始對 GitHub 排程回 403。有 FRED_API_KEY 時改走 FRED 官方 API，
+    轉成同樣格式的 CSV（observation_date,<id>），下游解析與 source 欄位都不變；沒有金鑰就回 None，照舊抓公開 CSV。"""
+    import json, os  # 函式內自帶，測試只截取部分程式碼執行時也能用
+    key = os.environ.get('FRED_API_KEY', '').strip()
+    parts = urllib.parse.urlparse(url)
+    if not key or parts.hostname != 'fred.stlouisfed.org' or parts.path != '/graph/fredgraph.csv':
+        return None
+    q = urllib.parse.parse_qs(parts.query); sid = q['id'][0]
+    params = {'series_id': sid, 'api_key': key, 'file_type': 'json'}
+    if q.get('cosd'): params['observation_start'] = q['cosd'][0]
+    if q.get('coed'): params['observation_end'] = q['coed'][0]
+    api = 'https://api.stlouisfed.org/fred/series/observations?' + urllib.parse.urlencode(params)
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(api, headers={'Accept': 'application/json'}), timeout=30) as r:
+                data = json.loads(r.read().decode('utf-8'))
+            break
+        except Exception as exc:
+            last = exc; time.sleep(2 * (attempt + 1))
+    else:
+        raise ValueError('FRED API ' + sid + ': ' + str(last).replace(key, '***')[:120])
+    return '\n'.join(['observation_date,' + sid] + [o['date'] + ',' + o['value'] for o in data.get('observations', [])]) + '\n'
 def fetch(url):
+    via_api = fred_api_csv(url)
+    if via_api is not None: return via_api
     # FRED 在 GitHub 雲端主機上擋自訂 User-Agent（2026-11-03 GitHub 實測：只有 Python 預設字串回 200，其他逾時或連線中斷）；
     # 對 FRED 輪流用 Python 預設字串（先）與原本字串；其他網站不變。
     # 擁有者 2026-11-05 21:54「好」：下載中斷最多試 4 次、間隔 5／10／20 秒；逾時、HTTP 錯誤等照舊最多 2 次、不等待，來源封鎖時不拖長。
