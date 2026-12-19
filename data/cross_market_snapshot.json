@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:16:09.063795+00:00",
+  "generated_at": "2026-12-19T10:25:31.850767+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1953,7 +1953,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
+      "fetched_at": "2026-12-19T10:25:31.850767+00:00"
     },
     "SP500": {
       "history": [
@@ -2464,7 +2464,7 @@
       "unit": "index_points",
       "status": "stale",
       "fetched_at": "2026-12-18T13:24:25.801239+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API SP500: HTTP Error 400: Bad Request"
     },
     "NASDAQCOM": {
       "history": [
@@ -2973,8 +2973,9 @@
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
-      "status": "ok",
-      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
+      "status": "stale",
+      "fetched_at": "2026-12-19T10:16:09.063795+00:00",
+      "error": "FRED API NASDAQCOM: HTTP Error 400: Bad Request"
     },
     "SOX": {
       "history": [
@@ -3487,13 +3488,17 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
+      "fetched_at": "2026-12-19T10:25:31.850767+00:00"
     }
   },
   "errors": [
     {
       "id": "SP500",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "FRED API SP500: HTTP Error 400: Bad Request"
+    },
+    {
+      "id": "NASDAQCOM",
+      "error": "FRED API NASDAQCOM: HTTP Error 400: Bad Request"
     }
   ],
   "flows": {
