@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:42:30.940077+00:00",
+  "generated_at": "2026-12-19T10:16:09.063795+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1953,7 +1953,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-19T01:42:30.940077+00:00"
+      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
     },
     "SP500": {
       "history": [
@@ -2469,11 +2469,6 @@
     "NASDAQCOM": {
       "history": [
         {
-          "date": "2026-07-29",
-          "value": 24442.94,
-          "available_at": "2026-07-29T20:15:00+00:00"
-        },
-        {
           "date": "2026-07-30",
           "value": 25122.18,
           "available_at": "2026-07-30T20:15:00+00:00"
@@ -2967,15 +2962,19 @@
           "date": "2026-12-17",
           "value": 24420.18,
           "available_at": "2026-12-17T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 24888.18,
+          "available_at": "2026-12-18T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-11",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-12",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
-      "status": "stale",
-      "fetched_at": "2026-12-18T13:24:25.801239+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
     },
     "SOX": {
       "history": [
@@ -3476,7 +3475,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 10194.412109375,
+          "value": 10194.41015625,
           "available_at": "2026-12-18T21:15:00+00:00"
         }
       ],
@@ -3488,16 +3487,12 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-19T01:42:30.940077+00:00"
+      "fetched_at": "2026-12-19T10:16:09.063795+00:00"
     }
   },
   "errors": [
     {
       "id": "SP500",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "id": "NASDAQCOM",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
