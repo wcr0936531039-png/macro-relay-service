@@ -23,6 +23,9 @@ def broken_transfer(exc):
     # 下載到一半被切斷（2026-11-05 GitHub 早上抓證交所上市公司名單：IncompleteRead，兩次都斷）或連線被重設。
     reason = getattr(exc, 'reason', None)
     return isinstance(exc, (http.client.IncompleteRead, ConnectionResetError)) or isinstance(reason, ConnectionResetError)
+def timed_out(exc):
+    reason = getattr(exc, 'reason', None)
+    return isinstance(exc, TimeoutError) or isinstance(reason, TimeoutError) or 'timed out' in str(exc)
 def fred_api_csv(url):
     """2026-12-19：FRED 公開 CSV（fredgraph.csv）開始對 GitHub 排程回 403。有 FRED_API_KEY 時改走 FRED 官方 API，
     轉成同樣格式的 CSV（observation_date,<id>），下游解析與 source 欄位都不變；沒有金鑰就回 None，照舊抓公開 CSV。"""
@@ -55,16 +58,22 @@ def fetch(url):
     # 對 FRED 輪流用 Python 預設字串（先）與原本字串；其他網站不變。
     # 擁有者 2026-11-05 21:54「好」：下載中斷最多試 4 次、間隔 5／10／20 秒；逾時、HTTP 錯誤等照舊最多 2 次、不等待，來源封鎖時不拖長。
     error = None
-    fred = urllib.parse.urlparse(url).hostname == 'fred.stlouisfed.org'
+    host = urllib.parse.urlparse(url).hostname or ''
+    fred = host == 'fred.stlouisfed.org'
+    # 2026-12-24：櫃買中心（tpex.org.tw）每日行情常超過 25 秒，12/23、12/24 每次收集都隨機掉一天（The read operation timed out）。
+    # 只對櫃買：等 60 秒、逾時最多試 3 次、間隔 10 秒；其他網站照 11/05 規則不變。
+    tpex = host.endswith('tpex.org.tw')
     for attempt in range(4):
         headers = {'Accept':'application/json,text/csv'}
         if not (fred and attempt % 2 == 0): headers['User-Agent'] = 'TaiwanStockMaster/1.0'
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=25).read().decode('utf-8-sig')
+            return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60 if tpex else 25).read().decode('utf-8-sig')
         except Exception as exc:
             error = exc
             if broken_transfer(exc):
                 if attempt < 3: time.sleep(RETRY_WAITS[attempt])
+            elif tpex and timed_out(exc) and attempt < 2:
+                time.sleep(10)
             elif attempt >= 1:
                 break
     raise error

@@ -247,6 +247,13 @@ class CollectorRetryTests(unittest.TestCase):
         result, sleeps, agents = self.run_fetch([self.mods.urllib.error.HTTPError("u", 404, "nf", {}, None)] * 2 + [b"never"])
         self.assertEqual((result, sleeps, len(agents)), ("HTTPError", [], 2))
 
+    def test_tpex_timeouts_get_three_waited_attempts(self):
+        # 2026-12-24：櫃買每日行情逾時，每次收集隨機掉一天；只對櫃買放寬。
+        url = "https://www.tpex.org.tw/www/zh-tw/afterTrading/otc?date=2026/12/23"
+        self.assertEqual(self.run_fetch([TimeoutError(), TimeoutError(), b"ok"], url)[:2], ("ok", [10, 10]))
+        result, sleeps, agents = self.run_fetch([TimeoutError()] * 3 + [b"never"], url)
+        self.assertEqual((result, sleeps, len(agents)), ("TimeoutError", [10, 10], 3))
+
     def test_fred_alternates_default_and_named_user_agent(self):
         result, _, agents = self.run_fetch([self.inc, self.inc, self.inc, b"ok"], "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB")
         self.assertEqual(result, "ok")
