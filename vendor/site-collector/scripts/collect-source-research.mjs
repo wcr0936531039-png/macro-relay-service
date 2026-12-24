@@ -10,8 +10,14 @@ const {SOURCE_FEED_REGISTRY,collectSourceFeed}=new Function('officialImportDate'
 const folder=process.argv[2];if(!folder)throw Error('Usage: node collect-source-research.mjs <payload-folder>');
 await mkdir(folder,{recursive:true});
 const results=await Promise.all(Object.entries(SOURCE_FEED_REGISTRY).map(async([key,spec])=>{
-  try {return await collectSourceFeed(key,{timeoutMs:15000});}
-  catch(error){return {key,source:spec.url,error:String(error.message||error),attempts:error.sourceAttempts||[]};}
+  // 2026-12-24：櫃買（tpex.org.tw）每日重大訊息常超過 15 秒逾時；櫃買來源等 45 秒、失敗隔 10 秒再試一次，其他來源不變。
+  const tpex=new URL(spec.url).hostname.endsWith('tpex.org.tw'),tries=tpex?2:1;
+  let last;
+  for(let i=0;i<tries;i++){
+    try {return await collectSourceFeed(key,{timeoutMs:tpex?45000:15000});}
+    catch(error){last={key,source:spec.url,error:String(error.message||error),attempts:error.sourceAttempts||[]};if(i+1<tries)await new Promise(r=>setTimeout(r,10000));}
+  }
+  return last;
 }));
 const feeds=results.filter(x=>!x.error),errors=results.filter(x=>x.error);
 if(feeds.length)await writeFile(path.join(folder,'sources.json'),JSON.stringify({schema_version:1,researchFeeds:feeds}));
