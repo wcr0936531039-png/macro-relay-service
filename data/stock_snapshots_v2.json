@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T19:16:14.437Z",
+  "generated_at": "2026-12-25T19:03:12.814Z",
   "stocks": {
     "2404": {
       "schema_version": 2,
       "ticker": "2404",
-      "updated_at": "2026-12-24T19:16:14.437Z",
+      "updated_at": "2026-12-25T19:03:12.814Z",
       "observations": [
         {
           "ticker": "2404",
@@ -552,7 +552,7 @@
     "5009": {
       "schema_version": 2,
       "ticker": "5009",
-      "updated_at": "2026-12-24T19:16:14.437Z",
+      "updated_at": "2026-12-25T19:03:12.814Z",
       "observations": [
         {
           "ticker": "5009",
@@ -589,7 +589,7 @@
     "5289": {
       "schema_version": 2,
       "ticker": "5289",
-      "updated_at": "2026-12-24T19:16:14.437Z",
+      "updated_at": "2026-12-25T19:03:12.814Z",
       "observations": [
         {
           "ticker": "5289",
@@ -626,7 +626,7 @@
     "8299": {
       "schema_version": 2,
       "ticker": "8299",
-      "updated_at": "2026-12-24T19:16:14.437Z",
+      "updated_at": "2026-12-25T19:03:12.814Z",
       "observations": [
         {
           "ticker": "8299",
