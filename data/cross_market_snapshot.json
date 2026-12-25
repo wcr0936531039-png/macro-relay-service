@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:24:31.703593+00:00",
+  "generated_at": "2026-12-25T02:46:39.033947+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1981,7 +1981,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-24T14:24:31.703593+00:00"
+      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
     },
     "SP500": {
       "history": [
@@ -2486,12 +2486,12 @@
           "available_at": "2026-12-23T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-17",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-18",
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-24T14:24:31.703593+00:00"
+      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
     },
     "NASDAQCOM": {
       "history": [
@@ -2996,20 +2996,15 @@
           "available_at": "2026-12-23T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-17",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-18",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-24T14:24:31.703593+00:00"
+      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
     },
     "SOX": {
       "history": [
-        {
-          "date": "2026-08-04",
-          "value": 12179.259765625,
-          "available_at": "2026-08-04T20:15:00+00:00"
-        },
         {
           "date": "2026-08-05",
           "value": 12008.8798828125,
@@ -3504,6 +3499,11 @@
           "date": "2026-12-23",
           "value": 9831.26953125,
           "available_at": "2026-12-23T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 9743.2529296875,
+          "available_at": "2026-12-24T21:15:00+00:00"
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=6mo&interval=1d",
@@ -3514,7 +3514,7 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-24T14:24:31.703593+00:00"
+      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
     }
   },
   "errors": [],
