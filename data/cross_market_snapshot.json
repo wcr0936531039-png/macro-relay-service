@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:46:39.033947+00:00",
+  "generated_at": "2026-12-25T14:19:50.995323+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1981,7 +1981,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
+      "fetched_at": "2026-12-25T14:19:50.995323+00:00"
     },
     "SP500": {
       "history": [
@@ -2491,15 +2491,10 @@
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
+      "fetched_at": "2026-12-25T14:19:50.995323+00:00"
     },
     "NASDAQCOM": {
       "history": [
-        {
-          "date": "2026-08-04",
-          "value": 26584.99,
-          "available_at": "2026-08-04T20:15:00+00:00"
-        },
         {
           "date": "2026-08-05",
           "value": 26363.44,
@@ -2994,6 +2989,11 @@
           "date": "2026-12-23",
           "value": 25028.96,
           "available_at": "2026-12-23T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 25187.15,
+          "available_at": "2026-12-24T21:15:00+00:00"
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-18",
@@ -3001,7 +3001,7 @@
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
+      "fetched_at": "2026-12-25T14:19:50.995323+00:00"
     },
     "SOX": {
       "history": [
@@ -3502,7 +3502,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 9743.2529296875,
+          "value": 9743.25,
           "available_at": "2026-12-24T21:15:00+00:00"
         }
       ],
@@ -3514,7 +3514,7 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-25T02:46:39.033947+00:00"
+      "fetched_at": "2026-12-25T14:19:50.995323+00:00"
     }
   },
   "errors": [],
