@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:26:53.294786+00:00",
+  "generated_at": "2026-12-26T22:03:17.574512+00:00",
   "series": {
     "SOFR": {
       "history": [
@@ -108,7 +108,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜SOFR",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "RRPONTSYD": {
@@ -217,7 +217,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜RRPONTSYD",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 8
     },
     "RPONTSYD": {
@@ -326,7 +326,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RPONTSYD&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜RPONTSYD",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 8
     },
     "UNRATE": {
@@ -415,7 +415,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜UNRATE",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 85
     },
     "SAHMREALTIME": {
@@ -504,7 +504,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜SAHMREALTIME",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 85
     },
     "T10Y2Y": {
@@ -613,7 +613,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜T10Y2Y",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DFII10": {
@@ -722,7 +722,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DFII10",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "T5YIE": {
@@ -831,7 +831,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜T5YIE",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "RSAFS": {
@@ -924,7 +924,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜RSAFS",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 85
     },
     "PAYEMS": {
@@ -1017,7 +1017,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜PAYEMS",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 85
     },
     "TPEX_BREADTH": {
@@ -1036,7 +1036,7 @@
           "value": 60.99744245524297
         }
       ],
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TW_NDC_SIGNAL": {
@@ -1054,7 +1054,7 @@
       "source": "https://data.gov.tw/dataset/6099",
       "method": "國發會原始月資料 ZIP，欄位「景氣對策信號綜合分數」及燈號；檔案 景氣指標與燈號.csv",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 120
     },
     "SP500": {
@@ -1163,7 +1163,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜SP500",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DJIA": {
@@ -1272,7 +1272,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DJIA",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "NASDAQCOM": {
@@ -1381,7 +1381,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜NASDAQCOM",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DCOILWTICO": {
@@ -1490,7 +1490,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DCOILWTICO",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DCOILBRENTEU": {
@@ -1599,7 +1599,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DCOILBRENTEU",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DHHNGSP": {
@@ -1708,7 +1708,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DHHNGSP",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "T10YIE": {
@@ -1817,7 +1817,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜T10YIE",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "CPILFESL": {
@@ -1906,7 +1906,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜CPILFESL",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 95
     },
     "PCEPILFE": {
@@ -1999,7 +1999,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜PCEPILFE",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 95
     },
     "BAMLH0A0HYM2": {
@@ -2108,7 +2108,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜BAMLH0A0HYM2",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "BAMLC0A0CM": {
@@ -2217,7 +2217,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜BAMLC0A0CM",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "IORB": {
@@ -2326,7 +2326,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜IORB",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "STLFSI4": {
@@ -2435,7 +2435,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜STLFSI4",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 14
     },
     "ICSA": {
@@ -2544,7 +2544,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜ICSA",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 14
     },
     "CCSA": {
@@ -2653,7 +2653,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜CCSA",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 21
     },
     "IC4WSA": {
@@ -2762,7 +2762,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IC4WSA&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜IC4WSA",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 14
     },
     "INDPRO": {
@@ -2855,7 +2855,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜INDPRO",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 95
     },
     "RRSFS": {
@@ -2944,7 +2944,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRSFS&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜RRSFS",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 95
     },
     "DTB3": {
@@ -3053,7 +3053,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DTB3",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DGS10": {
@@ -3162,7 +3162,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DGS10",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DGS30": {
@@ -3271,7 +3271,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DGS30",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "T10Y3M": {
@@ -3380,7 +3380,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜T10Y3M",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "VIXCLS": {
@@ -3490,7 +3490,7 @@
       "provider": "Cboe 官方 VIX 每日收盤｜VIX_History.csv",
       "method": "Cboe 官方每日收盤；2026-12-24 開 15.68、高 15.69、低 14.69、收 14.82。FRED VIXCLS 為同一指數轉載、晚約一天，作備援。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "DEXJPUS": {
@@ -3603,7 +3603,7 @@
       "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.JPY.EUR.SP00.A?lastNObservations=25&format=csvdata | https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=25&format=csvdata",
       "method": "ECB 同日 JPY/EUR ÷ USD/EUR；這是官方參考匯率交叉換算，不是即時外匯成交價。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 7
     },
     "WALCL": {
@@ -3712,7 +3712,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜WALCL",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 14
     },
     "WCESTUS1": {
@@ -3809,7 +3809,7 @@
       "release_date": "2026-12-23",
       "next_release_date": "2026-12-30",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 14
     },
     "NOCDFSA066MSFRBPHI": {
@@ -3906,7 +3906,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NOCDFSA066MSFRBPHI&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜NOCDFSA066MSFRBPHI",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 45
     },
     "TWSE_TAIEX": {
@@ -3991,7 +3991,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=open_data",
       "method": "TWSE 官方每日市場統計原始 CSV；直接讀取「發行量加權股價指數」欄位，成交金額以新臺幣元換算億元。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_TOTAL_TRADE_VALUE": {
@@ -4076,7 +4076,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=open_data",
       "method": "TWSE 官方每日市場統計原始 CSV；直接讀取「成交金額」欄位，成交金額以新臺幣元換算億元。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_MARGIN_BALANCE_NTD": {
@@ -4093,7 +4093,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261224&response=html",
       "method": "融資金額(仟元) 欄位；億元；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "DRTSCILM": {
@@ -4134,7 +4134,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DRTSCILM",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 120
     },
     "TWSE_MARGIN_CHANGE_NTD": {
@@ -4151,7 +4151,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261224&response=html",
       "method": "融資金額(仟元) 欄位；億元；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_MARGIN_BALANCE_UNITS": {
@@ -4168,7 +4168,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261224&response=html",
       "method": "融資(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_SHORT_BALANCE": {
@@ -4185,7 +4185,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261224&response=html",
       "method": "融券(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_SHORT_CHANGE": {
@@ -4202,7 +4202,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_MARGN?date=20261224&response=html",
       "method": "融券(交易單位) 欄位；張；日增減以今日餘額減前日餘額計算。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_BREADTH": {
@@ -4223,7 +4223,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=open_data",
       "method": "上市證券上漲占比 = 上漲 876 ÷（上漲 876 + 下跌 362）× 100%；平盤 168 家不放入分母。交易日與同日官方 FMTQIK 核對。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "DTWEXBGS": {
@@ -4332,7 +4332,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DTWEXBGS",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 10
     },
     "XAU": {
@@ -4347,9 +4347,9 @@
       "unit": "美元/金衡盎司",
       "provider": "Gold API｜XAU/USD 現貨參考價（第三方；非官方定盤價）",
       "source": "https://api.gold-api.com/price/XAU",
-      "method": "來源回傳 XAU/USD 報價 3636.98999，更新時間 2026-12-26T13:27:14+00:00；不是 LBMA 定盤價或即時交易所成交價。",
+      "method": "來源回傳 XAU/USD 報價 3636.98999，更新時間 2026-12-26T22:03:44+00:00；不是 LBMA 定盤價或即時交易所成交價。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 3
     },
     "TWSE_ELECTRONIC": {
@@ -4366,7 +4366,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-24，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_SEMICONDUCTOR": {
@@ -4383,7 +4383,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-24，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_FINANCIAL": {
@@ -4400,7 +4400,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-24，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_SHIPPING": {
@@ -4417,7 +4417,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-24，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_STEEL": {
@@ -4434,7 +4434,7 @@
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=IND&response=json",
       "method": "TWSE 每日收盤行情 MI_INDEX（type=IND）價格指數表的收盤指數；觀測日 2026-12-24，與加權指數同日。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "TWSE_DAYTRADE": {
@@ -4452,7 +4452,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/TWTB4U?response=json&date=20261224&selectType=All",
       "method": "TWTB4U 官方當沖成交量占市場比重 30.06%；當沖成交股數 2402928000；觀測日 2026-12-24。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "NYFED_REPO": {
@@ -4477,7 +4477,7 @@
       "source": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/8.json",
       "method": "同一操作日已公布 Repo 操作 accepted amount 合計 ÷ 1,000,000,000；觀測日 2026-12-23；與單一 RPONTSYD 序列口徑分開。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "NYFED_SRP": {
@@ -4506,7 +4506,7 @@
       "source": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/8.json",
       "method": "僅合計 operationMethod=Full Allotment、term=Overnight 且已公布 Results 的操作；原始 accepted 美元 ÷ 1,000,000,000；觀測日 2026-12-24。零承作仍保留為有效 0；不含一般 Repo／Reverse Repo。",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 5
     },
     "ICE_DXY": {
@@ -4525,7 +4525,7 @@
       "status": "stale",
       "fetched_at": "2026-12-07T08:34:43.476481+00:00",
       "max_age_days": 3,
-      "error": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798291660_AeR99zkYh5lIEY_8D8Aokx1IAPiDXNfnWQi9dUaJwJbGe3-bVQ&sg_fe=finance&ei=zMAva7DXFby5n88P1dWp0Ac; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
+      "error": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798322655_AeR99zk9Kqjo1jRu9hqw02moCbMqoS6RM_7M5leItCutatIY8Q&sg_fe=finance&ei=3zkwa5uABrnS_PUP3cG30AU; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
     },
     "TW_M1B_M2": {
       "history": [
@@ -4632,7 +4632,7 @@
       "m1b_yoy": 4.69,
       "m2_yoy": 6.1,
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 95
     },
     "DTWEXAFEGS": {
@@ -4801,7 +4801,7 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXAFEGS&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜DTWEXAFEGS",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 12
     },
     "U6RATE": {
@@ -4890,18 +4890,18 @@
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=U6RATE&cosd=2025-03-16",
       "provider": "FRED 官方公開 CSV｜U6RATE",
       "status": "ok",
-      "fetched_at": "2026-12-26T13:26:53.294786+00:00",
+      "fetched_at": "2026-12-26T22:03:17.574512+00:00",
       "max_age_days": 85
     }
   },
   "blocked_at": {
     "id": "ICE_DXY",
-    "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798291660_AeR99zkYh5lIEY_8D8Aokx1IAPiDXNfnWQi9dUaJwJbGe3-bVQ&sg_fe=finance&ei=zMAva7DXFby5n88P1dWp0Ac; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
+    "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798322655_AeR99zk9Kqjo1jRu9hqw02moCbMqoS6RM_7M5leItCutatIY8Q&sg_fe=finance&ei=3zkwa5uABrnS_PUP3cG30AU; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
   },
   "failures": [
     {
       "id": "ICE_DXY",
-      "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798291660_AeR99zkYh5lIEY_8D8Aokx1IAPiDXNfnWQi9dUaJwJbGe3-bVQ&sg_fe=finance&ei=zMAva7DXFby5n88P1dWp0Ac; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
+      "reason": "All Yahoo no-key endpoints failed: query1.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/DX-Y.NYB: HTTP Error 429: Too Many Requests; query2.finance.yahoo.com/^NYICDX: HTTP Error 429: Too Many Requests; google_finance_dxy_metric failed: Google Finance redirected to unexpected URL: https://www.google.com/sgsync?url=https://www.google.com/finance/quote/NYICDX:INDEXNYSEGIS?hl%3Den&sig=1798322655_AeR99zk9Kqjo1jRu9hqw02moCbMqoS6RM_7M5leItCutatIY8Q&sg_fe=finance&ei=3zkwa5uABrnS_PUP3cG30AU; marketwatch_dxy_metric failed: HTTP Error 401: HTTP Forbidden"
     }
   ],
   "coverage": {
