@@ -1,3 +1,6 @@
+# 最新：12/27 22:33 晚巡檢（唯讀）完成｜Gate 未提供/未提供
+runId 0b83b349-3d95-418d-8ef0-299c81e48275｜completedAt 2026-12-26T22:41:15.056Z（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
+異常：未提供｜主結論變化：未提供｜中繼 generatedAt 2026-12-27T01:03:50Z、errors 無｜market-stage generatedAt 2026-12-27T02:39:51+00:00、errors 無｜sourceAlerts（先前巡檢）count 0、list 無｜history HTTP 200，status 依唯讀指示未查
 # 最新：12/27 06:32 早巡檢（唯讀）完成｜Gate 未提供/未提供｜資料來源異常：先前巡檢：relay｜https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O：The operation was aborted due to timeout；先前巡檢：relay｜official：結束碼 1
 runId 899cf284-76f4-4ca0-a8a5-0a38b8c0e359｜completedAt 2026-12-24T04:36:10.062Z（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=not_in_bundle、series=imported、statistics=imported、cpi=imported、sources=imported、news=imported）｜等待 未提供
 異常：未提供｜主結論變化：未提供｜中繼 generatedAt 2026-12-26T01:52:44Z、errors 無｜market-stage generatedAt 2026-12-26T07:51:28+00:00、errors 無｜sourceAlerts（先前巡檢）count 2、list relay｜https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O：The operation was aborted due to timeout、relay｜official：結束碼 1｜history HTTP 200，status 依唯讀指示未查
