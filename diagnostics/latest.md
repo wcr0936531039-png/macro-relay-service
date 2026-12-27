@@ -1,3 +1,6 @@
+# 最新：12/28 06:34 早巡檢（唯讀）完成｜Gate 未提供/未提供
+runId 0b83b349-3d95-418d-8ef0-299c81e48275｜completedAt 2026-12-26T22:41:15.056Z（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
+異常：未提供｜主結論變化：未提供｜中繼 generatedAt 2026-12-27T01:03:50Z、errors 無｜market-stage generatedAt 2026-12-27T02:39:51+00:00、errors 無｜sourceAlerts（先前巡檢）count 0、list 無｜history HTTP 200，status 依唯讀指示未查
 # 最新：12/27 22:33 晚巡檢（唯讀）完成｜Gate 未提供/未提供
 runId 0b83b349-3d95-418d-8ef0-299c81e48275｜completedAt 2026-12-26T22:41:15.056Z（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
 異常：未提供｜主結論變化：未提供｜中繼 generatedAt 2026-12-27T01:03:50Z、errors 無｜market-stage generatedAt 2026-12-27T02:39:51+00:00、errors 無｜sourceAlerts（先前巡檢）count 0、list 無｜history HTTP 200，status 依唯讀指示未查
