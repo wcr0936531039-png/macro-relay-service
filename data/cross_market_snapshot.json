@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:38:54.005569+00:00",
+  "generated_at": "2026-12-28T17:16:16.712973+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
@@ -1957,6 +1957,13 @@
           "totalValueTwd": 588294518817.0,
           "available_at": "2026-12-24T05:30:00+00:00",
           "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 37870.34,
+          "totalValueTwd": 546716153171.0,
+          "available_at": "2026-12-28T05:30:00+00:00",
+          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json"
         }
       ],
       "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
@@ -1981,7 +1988,7 @@
       "unit": "index_points",
       "warnings": [],
       "status": "ok",
-      "fetched_at": "2026-12-26T02:38:54.005569+00:00"
+      "fetched_at": "2026-12-28T17:16:16.712973+00:00"
     },
     "SP500": {
       "history": [
@@ -2486,12 +2493,12 @@
           "available_at": "2026-12-23T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-19",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-21",
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-26T02:38:54.005569+00:00"
+      "fetched_at": "2026-12-28T17:16:16.712973+00:00"
     },
     "NASDAQCOM": {
       "history": [
@@ -2996,12 +3003,12 @@
           "available_at": "2026-12-24T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-19",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-21",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-26T02:38:54.005569+00:00"
+      "fetched_at": "2026-12-28T17:16:16.712973+00:00"
     },
     "SOX": {
       "history": [
@@ -3514,30 +3521,12 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-26T02:38:54.005569+00:00"
+      "fetched_at": "2026-12-28T17:16:16.712973+00:00"
     }
   },
   "errors": [],
   "flows": {
     "history": [
-      {
-        "date": "2026-12-11",
-        "fetched_at": "2026-12-11T23:56:34.314788+00:00",
-        "totalValueTwd": 619678527784.0,
-        "status": "ok",
-        "sources": [
-          "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
-          "https://www.twse.com.tw/fund/BFI82U?dayDate=20261211&type=day&response=json",
-          "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261211&selectType=All&response=json"
-        ],
-        "scope": "TWSE_all_listed_securities",
-        "investmentTrustNetTwd": -9715877066.0,
-        "foreignNetTwd": -50187919204.0,
-        "dayTradeBuyTwd": 217340487520.0,
-        "dayTradeSellTwd": 217624789180.0,
-        "dayTradeValueTwd": 217482638350.0,
-        "nonDayTradeValueTwd": 402195889434.0
-      },
       {
         "date": "2026-12-14",
         "fetched_at": "2026-12-15T02:46:40.953458+00:00",
@@ -3699,6 +3688,24 @@
         "dayTradeSellTwd": 299364539580.0,
         "dayTradeValueTwd": 298980444935.0,
         "nonDayTradeValueTwd": 289314073882.0
+      },
+      {
+        "date": "2026-12-28",
+        "fetched_at": "2026-12-28T17:16:16.712973+00:00",
+        "totalValueTwd": 546716153171.0,
+        "status": "ok",
+        "sources": [
+          "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20261201&response=json",
+          "https://www.twse.com.tw/fund/BFI82U?dayDate=20261228&type=day&response=json",
+          "https://www.twse.com.tw/exchangeReport/TWTB4U?date=20261228&selectType=All&response=json"
+        ],
+        "scope": "TWSE_all_listed_securities",
+        "investmentTrustNetTwd": 2344137854.0,
+        "foreignNetTwd": 1706151188.0,
+        "dayTradeBuyTwd": 282362094020.0,
+        "dayTradeSellTwd": 283305793350.0,
+        "dayTradeValueTwd": 282833943685.0,
+        "nonDayTradeValueTwd": 263882209486.0
       }
     ],
     "scope": "TWSE_all_listed_securities",
