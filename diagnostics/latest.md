@@ -1,3 +1,7 @@
+# 最新：12/31 22:31 晚巡檢（唯讀）完成｜Gate 未提供/未提供
+runId da075746-7533-414c-9e46-a44bad0be15f｜completedAt 未提供（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=imported、series=imported、statistics=imported、cpi=imported、sources=imported、news=imported）｜等待 未提供
+異常：未提供（history 第一筆 completedAt 為空）｜主結論變化：未提供｜中繼 generatedAt 2026-12-31T09:38:07Z、errors 無｜market-stage generatedAt 2026-12-31T09:48:34+00:00、errors 無｜sourceAlerts（先前巡檢）count 未提供、list 未提供｜history HTTP 200，status 依唯讀指示未查
+
 # 最新：12/31 06:27 早巡檢（唯讀）完成｜Gate 未提供/未提供｜資料來源異常：中繼：DEXJPUS-release：time data 'Not Available' does not match format '%b %d, %Y'；中繼：DTWEXAFEGS-release：time data 'Not Available' does not match format '%b %d, %Y'
 runId 0b83b349-3d95-418d-8ef0-299c81e48275｜completedAt 2026-12-26T22:41:15.056Z（先前巡檢）｜查詢 0 次｜relayImport ok（各組 market=imported、series=imported、statistics=not_in_bundle、cpi=imported、sources=imported、news=imported）｜等待 未提供
 異常：未提供｜主結論變化：未提供｜中繼 generatedAt 2026-12-30T21:39:07Z、errors DEXJPUS-release：time data 'Not Available' does not match format '%b %d, %Y'；DTWEXAFEGS-release：time data 'Not Available' does not match format '%b %d, %Y'｜market-stage generatedAt 2026-12-30T14:45:08+00:00、errors 無｜sourceAlerts（先前巡檢）count 0、list 無｜history HTTP 200，status 依唯讀指示未查
