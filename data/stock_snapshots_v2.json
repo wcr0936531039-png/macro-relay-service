@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:55:42.744Z",
+  "generated_at": "2026-12-31T20:15:24.857Z",
   "stocks": {
     "2404": {
       "schema_version": 2,
       "ticker": "2404",
-      "updated_at": "2026-12-30T19:55:42.744Z",
+      "updated_at": "2026-12-31T20:15:24.857Z",
       "observations": [
         {
           "ticker": "2404",
@@ -636,19 +636,49 @@
           "source": "TWSE official",
           "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
           "status": "ok"
+        },
+        {
+          "ticker": "2404",
+          "metric": "close",
+          "value": 946,
+          "observed_at": "2026-12-31",
+          "period": "daily",
+          "source": "TWSE official",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
+          "status": "ok"
+        },
+        {
+          "ticker": "2404",
+          "metric": "volume_shares",
+          "value": 1680656,
+          "observed_at": "2026-12-31",
+          "period": "daily",
+          "source": "TWSE official",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
+          "status": "ok"
+        },
+        {
+          "ticker": "2404",
+          "metric": "turnover_twd",
+          "value": 1613285450,
+          "observed_at": "2026-12-31",
+          "period": "daily",
+          "source": "TWSE official",
+          "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
+          "status": "ok"
         }
       ]
     },
     "5009": {
       "schema_version": 2,
       "ticker": "5009",
-      "updated_at": "2026-12-30T19:55:42.744Z",
+      "updated_at": "2026-12-31T20:15:24.857Z",
       "observations": [
         {
           "ticker": "5009",
           "metric": "close",
-          "value": 29.25,
-          "observed_at": "2026-12-30",
+          "value": 29.65,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -657,8 +687,8 @@
         {
           "ticker": "5009",
           "metric": "volume_shares",
-          "value": 368270,
-          "observed_at": "2026-12-30",
+          "value": 557926,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -667,8 +697,8 @@
         {
           "ticker": "5009",
           "metric": "turnover_twd",
-          "value": 10786731,
-          "observed_at": "2026-12-30",
+          "value": 16459045,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -679,13 +709,13 @@
     "5289": {
       "schema_version": 2,
       "ticker": "5289",
-      "updated_at": "2026-12-30T19:55:42.744Z",
+      "updated_at": "2026-12-31T20:15:24.857Z",
       "observations": [
         {
           "ticker": "5289",
           "metric": "close",
-          "value": 789,
-          "observed_at": "2026-12-30",
+          "value": 796,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -694,8 +724,8 @@
         {
           "ticker": "5289",
           "metric": "volume_shares",
-          "value": 791563,
-          "observed_at": "2026-12-30",
+          "value": 1406775,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -704,8 +734,8 @@
         {
           "ticker": "5289",
           "metric": "turnover_twd",
-          "value": 621075112,
-          "observed_at": "2026-12-30",
+          "value": 1118147922,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -716,13 +746,13 @@
     "8299": {
       "schema_version": 2,
       "ticker": "8299",
-      "updated_at": "2026-12-30T19:55:42.744Z",
+      "updated_at": "2026-12-31T20:15:24.857Z",
       "observations": [
         {
           "ticker": "8299",
           "metric": "close",
-          "value": 1805,
-          "observed_at": "2026-12-30",
+          "value": 1845,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -731,8 +761,8 @@
         {
           "ticker": "8299",
           "metric": "volume_shares",
-          "value": 4119037,
-          "observed_at": "2026-12-30",
+          "value": 8304646,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
@@ -741,8 +771,8 @@
         {
           "ticker": "8299",
           "metric": "turnover_twd",
-          "value": 7441644990,
-          "observed_at": "2026-12-30",
+          "value": 15579485070,
+          "observed_at": "2026-12-31",
           "period": "daily",
           "source": "TPEx official",
           "source_url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
