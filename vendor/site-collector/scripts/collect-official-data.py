@@ -206,6 +206,10 @@ def collect_macro():
                 page=fetch(source); (rawdir/(key+'-release.html')).write_text(page)
                 latest=re.search(r'(\d{4}-\d{2}-\d{2}):\s*<span[^>]*class="series-meta-observation-value"[^>]*>([\d.,]+)</span>',page)
                 release=re.search(r'Next Release Date:\s*<span[^>]*>([^<]+)</span>',page)
+                # 2026-12-30：年底 FRED 頁面的下次公布日寫「Not Available」（新年度行事曆還沒公告），解析失敗被當成錯誤。
+                # 照實記成 skipped（不是錯誤），這次就不附 releaseVerification，資料照常發布。
+                if release and html.unescape(release[1]).strip().lower() in ('not available','n/a'):
+                    errors.append({'source':key+'-release','error':'skipped: FRED next release date Not Available'}); release=None
                 if latest and release and latest[1]<=utc_today().isoformat():
                     next_date=dt.datetime.strptime(html.unescape(release[1]).strip(),'%b %d, %Y').date().isoformat()
                     if latest[1]!=history[-1]['date'] or abs(number(latest[2])-history[-1]['value'])>1e-8: raise ValueError('FRED page/CSV latest observation mismatch')
