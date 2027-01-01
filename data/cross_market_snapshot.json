@@ -1,150 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:55:05.965738+00:00",
+  "generated_at": "2027-01-01T03:16:07.651666+00:00",
   "basis": "local_currency_price_index",
   "markets": {
     "TWSE_TAIEX": {
       "history": [
-        {
-          "date": "2025-11-03",
-          "value": 28334.59,
-          "totalValueTwd": 581496914983.0,
-          "available_at": "2025-11-03T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-04",
-          "value": 28116.56,
-          "totalValueTwd": 604283395876.0,
-          "available_at": "2025-11-04T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-05",
-          "value": 27717.06,
-          "totalValueTwd": 619346788683.0,
-          "available_at": "2025-11-05T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-06",
-          "value": 27899.45,
-          "totalValueTwd": 514272235406.0,
-          "available_at": "2025-11-06T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-07",
-          "value": 27651.41,
-          "totalValueTwd": 486727226387.0,
-          "available_at": "2025-11-07T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-10",
-          "value": 27869.51,
-          "totalValueTwd": 504213278890.0,
-          "available_at": "2025-11-10T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-11",
-          "value": 27784.95,
-          "totalValueTwd": 584494820328.0,
-          "available_at": "2025-11-11T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-12",
-          "value": 27947.09,
-          "totalValueTwd": 576091990790.0,
-          "available_at": "2025-11-12T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-13",
-          "value": 27903.56,
-          "totalValueTwd": 674189961874.0,
-          "available_at": "2025-11-13T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-14",
-          "value": 27397.5,
-          "totalValueTwd": 614575227909.0,
-          "available_at": "2025-11-14T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-17",
-          "value": 27447.31,
-          "totalValueTwd": 547722102923.0,
-          "available_at": "2025-11-17T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-18",
-          "value": 26756.12,
-          "totalValueTwd": 672757035089.0,
-          "available_at": "2025-11-18T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-19",
-          "value": 26580.12,
-          "totalValueTwd": 516180089038.0,
-          "available_at": "2025-11-19T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-20",
-          "value": 27426.36,
-          "totalValueTwd": 592368253864.0,
-          "available_at": "2025-11-20T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-21",
-          "value": 26434.94,
-          "totalValueTwd": 581860848616.0,
-          "available_at": "2025-11-21T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-24",
-          "value": 26504.24,
-          "totalValueTwd": 749163116671.0,
-          "available_at": "2025-11-24T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-25",
-          "value": 26912.17,
-          "totalValueTwd": 490750703418.0,
-          "available_at": "2025-11-25T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-26",
-          "value": 27409.54,
-          "totalValueTwd": 523531629362.0,
-          "available_at": "2025-11-26T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-27",
-          "value": 27554.53,
-          "totalValueTwd": 506517208172.0,
-          "available_at": "2025-11-27T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
-        {
-          "date": "2025-11-28",
-          "value": 27626.48,
-          "totalValueTwd": 489885964092.0,
-          "available_at": "2025-11-28T05:30:00+00:00",
-          "source": "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
-        },
         {
           "date": "2025-12-01",
           "value": 27342.53,
@@ -2001,15 +1861,16 @@
         "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260301&response=json",
         "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260201&response=json",
         "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20260101&response=json",
-        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json",
-        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251101&response=json"
+        "https://www.twse.com.tw/exchangeReport/FMTQIK?date=20251201&response=json"
       ],
       "provider": "TWSE official FMTQIK | TAIEX price index",
       "market": "TW",
       "unit": "index_points",
-      "warnings": [],
+      "warnings": [
+        "20270101: TWSE FMTQIK status is not OK"
+      ],
       "status": "ok",
-      "fetched_at": "2026-12-31T14:55:05.965738+00:00"
+      "fetched_at": "2027-01-01T03:16:07.651666+00:00"
     },
     "SP500": {
       "history": [
@@ -2514,12 +2375,12 @@
           "available_at": "2026-12-30T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-24",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-06-25",
       "provider": "FRED official published price-index history | SP500",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-31T14:55:05.965738+00:00"
+      "fetched_at": "2027-01-01T03:16:07.651666+00:00"
     },
     "NASDAQCOM": {
       "history": [
@@ -3024,20 +2885,15 @@
           "available_at": "2026-12-30T21:15:00+00:00"
         }
       ],
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-24",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-06-25",
       "provider": "FRED official published price-index history | NASDAQCOM",
       "market": "US",
       "unit": "index_points",
       "status": "ok",
-      "fetched_at": "2026-12-31T14:55:05.965738+00:00"
+      "fetched_at": "2027-01-01T03:16:07.651666+00:00"
     },
     "SOX": {
       "history": [
-        {
-          "date": "2026-08-10",
-          "value": 11993.8603515625,
-          "available_at": "2026-08-10T20:15:00+00:00"
-        },
         {
           "date": "2026-08-11",
           "value": 12098.4697265625,
@@ -3532,6 +3388,11 @@
           "date": "2026-12-30",
           "value": 9491.349609375,
           "available_at": "2026-12-30T21:15:00+00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "value": 9339.9208984375,
+          "available_at": "2026-12-31T21:15:00+00:00"
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=6mo&interval=1d",
@@ -3542,7 +3403,7 @@
         "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&limit=120: Nasdaq SOX symbol mismatch"
       ],
       "status": "ok",
-      "fetched_at": "2026-12-31T14:55:05.965738+00:00"
+      "fetched_at": "2027-01-01T03:16:07.651666+00:00"
     }
   },
   "errors": [],
