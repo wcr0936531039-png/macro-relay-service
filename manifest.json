@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "generatedAt": "2027-01-02T02:17:28Z",
+ "window": "morning-no-statistics",
+ "collector": {
+  "repo": "wcr0936531039-png/macro-relay-service",
+  "commit": "a1eb84b88c73560bf9f32d6f897be9a813279f35",
+  "run": "53234669806",
+  "siteCollector": "v258"
+ },
+ "parts": [
+  {
+   "name": "universe.json",
+   "kind": "universe",
+   "sha256": "3d14654f97106dff65e633f520b09d97a4ee3b29eb9c283b3952c57c7f2b9ad6",
+   "bytes": 589652
+  },
+  {
+   "name": "series.json",
+   "kind": "series",
+   "sha256": "4552b8c3e786c61c6fce29fc09ee417e4361c944e84cbc2cf8a66b97af3dad76",
+   "bytes": 19198
+  },
+  {
+   "name": "cpi.json",
+   "kind": "cpi",
+   "sha256": "d388e8ecad72b62797de87250d42448d7911b88dcca1bf146f948fbd4ef3c95e",
+   "bytes": 2468
+  },
+  {
+   "name": "sources.json",
+   "kind": "sources",
+   "sha256": "1352a6653c57d91f35a1c499814d665fffcd68863a5a3a626f5ee539b9295268",
+   "bytes": 200454
+  },
+  {
+   "name": "news.json",
+   "kind": "news",
+   "sha256": "9c8f0fba298f1cd352858a2785cc73f77ed23bb20cf052ef7c3e4d680b30e0d4",
+   "bytes": 2164
+  },
+  {
+   "name": "2026-12-24.json",
+   "kind": "market",
+   "sha256": "f3b7aae8677f7a39f9f606537bfbd8ac77c4fad0e3e45e29ac3f3020a570f01e",
+   "bytes": 531453
+  },
+  {
+   "name": "2026-12-28.json",
+   "kind": "market",
+   "sha256": "9fffc0e94c8ce43764b043c83cfe78c5f163f7a97c752a586c00137903ae6993",
+   "bytes": 532042
+  },
+  {
+   "name": "2026-12-29.json",
+   "kind": "market",
+   "sha256": "4dabe0e448c88b724584b6c34e6d38bffbb7b0b0c9742dcdeb129576f9be4565",
+   "bytes": 531412
+  },
+  {
+   "name": "2026-12-30.json",
+   "kind": "market",
+   "sha256": "f48ba8d87734498947855969e3527f6f9a4a536225ecb1dd201b33fb1b8161f2",
+   "bytes": 531666
+  },
+  {
+   "name": "2026-12-31.json",
+   "kind": "market",
+   "sha256": "8c44246410a6cbf887cc86b6308ef12cef9588d29f542ee308ed79b95fcd8308",
+   "bytes": 531806
+  }
+ ],
+ "errors": [
+  {
+   "source": "DEXJPUS-release",
+   "error": "skipped: FRED next release date Not Available"
+  },
+  {
+   "source": "DTWEXAFEGS-release",
+   "error": "skipped: FRED next release date Not Available"
+  },
+  {
+   "source": "TWSE-statistics",
+   "error": "skipped: --skip-statistics"
+  },
+  {
+   "source": "BLS-core-CPI",
+   "error": "BLS Current: HTTP Error 403: Forbidden; official API fallback used"
+  }
+ ],
+ "carryNote": "上一份套件沒有信用統計"
+}
